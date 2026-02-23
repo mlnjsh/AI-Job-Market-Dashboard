@@ -1,0 +1,15 @@
+name: Refresh Data
+
+on:
+  schedule:
+    - cron: '0 0 * * 0' # Sunday 00:00 UTC
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      - name: Placeholder Step
+        run: echo "Refreshing data using src/data_generation/generate.py"

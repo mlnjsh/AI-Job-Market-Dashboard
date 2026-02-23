@@ -1,0 +1,2001 @@
+Date,Role,Experience,Location,Base_Salary
+2022-05-10,AI Research Scientist,Senior,Austin,484000.0
+2023-07-18,Data Scientist,Mid,New York,245000.0
+2023-02-04,Deep Learning Engineer,Mid,New York,333000.0
+2022-12-31,Computer Vision Engineer,Mid,Seattle,220000.0
+2024-06-26,AI Product Manager,Senior,Austin,355000.0
+2025-12-09,Deep Learning Engineer,Executive,New York,881000.0
+2021-04-11,NLP Engineer,Mid,Emerging Hub,119000.0
+2023-05-23,Machine Learning Engineer,Senior,New York,391000.0
+2020-11-26,AI Research Scientist,Executive,New York,657000.0
+2024-01-22,Machine Learning Engineer,Executive,London,604000.0
+2025-11-05,Machine Learning Engineer,Senior,Remote,400000.0
+2020-05-10,Computer Vision Engineer,Senior,Remote,228000.0
+2024-08-12,Agentic AI Architect,Mid,New York,373000.0
+2022-02-08,Machine Learning Engineer,Senior,Toronto,214000.0
+2024-02-24,Data Scientist,Mid,London,263000.0
+2023-04-30,NLP Engineer,Senior,New York,462000.0
+2022-08-13,Machine Learning Engineer,Mid,San Francisco Bay Area,232000.0
+2023-03-30,Deep Learning Engineer,Senior,New York,421000.0
+2021-04-04,Computer Vision Engineer,Senior,Seattle,373000.0
+2020-01-22,Deep Learning Engineer,Entry,Remote,111000.0
+2022-01-17,Machine Learning Engineer,Senior,Seattle,360000.0
+2021-04-19,Data Scientist,Mid,Emerging Hub,128000.0
+2022-12-18,NLP Engineer,Senior,London,344000.0
+2025-08-09,Deep Learning Engineer,Mid,Austin,295000.0
+2022-09-02,Machine Learning Engineer,Mid,London,250000.0
+2024-12-11,NLP Engineer,Executive,San Francisco Bay Area,821000.0
+2020-07-08,Machine Learning Engineer,Mid,New York,243000.0
+2021-07-16,Computer Vision Engineer,Senior,San Francisco Bay Area,314000.0
+2025-03-14,Machine Learning Engineer,Mid,Austin,272000.0
+2023-06-21,Generative AI Developer,Mid,New York,320000.0
+2024-03-08,Data Scientist,Mid,Remote,232000.0
+2021-10-08,Data Scientist,Mid,Seattle,217000.0
+2025-08-30,Machine Learning Engineer,Mid,San Francisco Bay Area,318000.0
+2023-07-21,Data Scientist,Entry,New York,209000.0
+2021-08-23,AI Product Manager,Mid,Remote,170000.0
+2025-08-23,Agentic AI Architect,Entry,Toronto,212000.0
+2020-08-29,Data Scientist,Executive,New York,574000.0
+2025-08-03,Data Scientist,Executive,London,739000.0
+2023-09-25,Computer Vision Engineer,Mid,San Francisco Bay Area,311000.0
+2025-11-09,AI Product Manager,Senior,Emerging Hub,300000.0
+2023-10-22,Deep Learning Engineer,Mid,Austin,237000.0
+2024-01-18,Data Scientist,Senior,Seattle,520000.0
+2022-02-14,Data Scientist,Senior,London,299000.0
+2020-02-04,Computer Vision Engineer,Executive,San Francisco Bay Area,522000.0
+2025-05-09,Machine Learning Engineer,Mid,Emerging Hub,192000.0
+2024-05-04,Deep Learning Engineer,Senior,San Francisco Bay Area,445000.0
+2022-10-18,Data Scientist,Mid,Austin,174000.0
+2023-02-03,NLP Engineer,Executive,Seattle,747000.0
+2024-02-09,Machine Learning Engineer,Entry,Toronto,121000.0
+2021-12-03,Deep Learning Engineer,Senior,Remote,246000.0
+2024-04-28,AI Research Scientist,Senior,Austin,517000.0
+2020-06-10,Deep Learning Engineer,Senior,Austin,282000.0
+2020-07-20,Machine Learning Engineer,Entry,Remote,101000.0
+2025-06-04,Deep Learning Engineer,Executive,San Francisco Bay Area,766000.0
+2022-09-22,Deep Learning Engineer,Entry,Seattle,192000.0
+2022-03-26,Deep Learning Engineer,Senior,Seattle,355000.0
+2021-03-31,Deep Learning Engineer,Mid,Emerging Hub,142000.0
+2023-06-29,Computer Vision Engineer,Mid,New York,279000.0
+2022-10-13,NLP Engineer,Mid,Toronto,194000.0
+2020-12-03,Data Scientist,Mid,Austin,170000.0
+2022-05-28,NLP Engineer,Entry,Seattle,221000.0
+2022-12-12,AI Research Scientist,Entry,Seattle,255000.0
+2022-03-02,Machine Learning Engineer,Mid,Seattle,243000.0
+2022-02-02,Machine Learning Engineer,Senior,New York,400000.0
+2021-01-14,Data Scientist,Senior,Seattle,332000.0
+2021-05-07,NLP Engineer,Entry,San Francisco Bay Area,172000.0
+2023-03-26,Computer Vision Engineer,Mid,Remote,228000.0
+2025-08-24,NLP Engineer,Entry,Emerging Hub,129000.0
+2020-03-05,AI Research Scientist,Entry,Seattle,197000.0
+2023-09-29,Data Scientist,Senior,Seattle,421000.0
+2023-02-26,Machine Learning Engineer,Senior,San Francisco Bay Area,405000.0
+2025-07-20,Data Scientist,Entry,Austin,192000.0
+2024-02-04,Data Scientist,Mid,Remote,194000.0
+2023-03-08,Machine Learning Engineer,Entry,San Francisco Bay Area,225000.0
+2024-03-02,Machine Learning Engineer,Senior,San Francisco Bay Area,529000.0
+2021-01-26,Deep Learning Engineer,Executive,Remote,416000.0
+2024-08-25,Computer Vision Engineer,Entry,Austin,157000.0
+2021-02-22,Agentic AI Architect,Mid,San Francisco Bay Area,340000.0
+2021-01-13,Generative AI Developer,Senior,Austin,399000.0
+2024-12-01,Deep Learning Engineer,Executive,Seattle,697000.0
+2025-09-19,Data Scientist,Mid,New York,317000.0
+2025-12-22,Deep Learning Engineer,Entry,Remote,137000.0
+2020-07-19,NLP Engineer,Entry,Remote,112000.0
+2025-02-06,Machine Learning Engineer,Mid,New York,334000.0
+2022-02-18,Data Scientist,Mid,Remote,191000.0
+2021-05-17,AI Product Manager,Entry,New York,163000.0
+2024-10-17,Data Scientist,Mid,Remote,212000.0
+2022-03-15,Deep Learning Engineer,Entry,New York,197000.0
+2025-11-16,Deep Learning Engineer,Senior,Remote,322000.0
+2025-03-10,Machine Learning Engineer,Mid,Remote,192000.0
+2024-04-19,Data Scientist,Entry,San Francisco Bay Area,208000.0
+2022-08-18,Data Scientist,Mid,Remote,166000.0
+2024-01-25,Machine Learning Engineer,Mid,Remote,176000.0
+2022-10-25,Machine Learning Engineer,Executive,Remote,407000.0
+2021-05-17,AI Product Manager,Mid,Seattle,256000.0
+2021-02-01,Data Scientist,Mid,Remote,152000.0
+2022-05-20,AI Research Scientist,Senior,Remote,355000.0
+2021-01-27,Data Scientist,Mid,Seattle,216000.0
+2020-07-25,Generative AI Developer,Executive,Emerging Hub,403000.0
+2022-11-04,Data Scientist,Mid,San Francisco Bay Area,288000.0
+2025-02-24,Data Scientist,Mid,San Francisco Bay Area,338000.0
+2024-01-24,AI Product Manager,Entry,London,192000.0
+2022-05-13,AI Product Manager,Mid,London,250000.0
+2021-07-17,Machine Learning Engineer,Senior,Austin,278000.0
+2022-10-17,NLP Engineer,Senior,San Francisco Bay Area,477000.0
+2020-04-05,AI Research Scientist,Mid,Emerging Hub,151000.0
+2025-04-07,AI Research Scientist,Mid,San Francisco Bay Area,540000.0
+2024-10-23,Machine Learning Engineer,Senior,San Francisco Bay Area,472000.0
+2024-08-05,Machine Learning Engineer,Executive,San Francisco Bay Area,859000.0
+2021-06-24,Computer Vision Engineer,Entry,London,131000.0
+2022-11-25,AI Research Scientist,Mid,Remote,224000.0
+2023-03-29,Data Scientist,Mid,Austin,252000.0
+2024-09-18,Computer Vision Engineer,Senior,Remote,292000.0
+2024-12-24,NLP Engineer,Entry,San Francisco Bay Area,293000.0
+2024-05-16,Machine Learning Engineer,Mid,London,256000.0
+2022-03-06,Deep Learning Engineer,Senior,New York,433000.0
+2022-11-17,Machine Learning Engineer,Entry,New York,195000.0
+2024-07-01,NLP Engineer,Mid,San Francisco Bay Area,334000.0
+2023-09-25,Deep Learning Engineer,Mid,Austin,194000.0
+2025-06-04,Generative AI Developer,Mid,London,345000.0
+2023-09-16,Machine Learning Engineer,Mid,Remote,211000.0
+2024-07-21,Machine Learning Engineer,Mid,New York,289000.0
+2024-03-09,Data Scientist,Entry,San Francisco Bay Area,225000.0
+2025-07-31,Data Scientist,Mid,Austin,221000.0
+2024-02-05,Machine Learning Engineer,Senior,San Francisco Bay Area,460000.0
+2023-11-09,AI Ethicist,Senior,Remote,333000.0
+2023-11-01,Machine Learning Engineer,Entry,Austin,143000.0
+2023-07-30,Data Scientist,Entry,San Francisco Bay Area,226000.0
+2022-08-30,NLP Engineer,Mid,Emerging Hub,157000.0
+2024-11-03,Data Scientist,Mid,London,260000.0
+2023-07-06,NLP Engineer,Mid,San Francisco Bay Area,287000.0
+2021-12-10,Machine Learning Engineer,Senior,Austin,293000.0
+2024-01-19,AI Research Scientist,Entry,Seattle,256000.0
+2023-12-05,Machine Learning Engineer,Entry,Remote,149000.0
+2021-10-10,Machine Learning Engineer,Mid,Remote,154000.0
+2020-11-13,AI Ethicist,Senior,Emerging Hub,255000.0
+2023-06-11,Machine Learning Engineer,Entry,London,175000.0
+2021-11-14,AI Research Scientist,Senior,New York,469000.0
+2021-10-25,Data Scientist,Mid,Remote,178000.0
+2025-06-21,Data Scientist,Senior,San Francisco Bay Area,572000.0
+2024-06-19,AI Product Manager,Senior,London,343000.0
+2024-02-04,Machine Learning Engineer,Mid,London,226000.0
+2023-02-10,Deep Learning Engineer,Mid,San Francisco Bay Area,283000.0
+2025-01-27,Generative AI Developer,Mid,New York,345000.0
+2024-02-29,Deep Learning Engineer,Mid,Remote,238000.0
+2021-07-17,Generative AI Developer,Senior,Remote,351000.0
+2023-07-15,Machine Learning Engineer,Senior,San Francisco Bay Area,463000.0
+2024-06-24,Data Scientist,Senior,San Francisco Bay Area,481000.0
+2021-11-29,Data Scientist,Senior,Seattle,360000.0
+2025-11-30,Computer Vision Engineer,Mid,Remote,181000.0
+2020-01-02,Agentic AI Architect,Entry,San Francisco Bay Area,176000.0
+2021-10-03,Data Scientist,Senior,Toronto,337000.0
+2024-05-08,Deep Learning Engineer,Mid,San Francisco Bay Area,368000.0
+2022-05-04,Machine Learning Engineer,Senior,Austin,300000.0
+2024-10-25,Deep Learning Engineer,Mid,New York,334000.0
+2024-07-19,AI Research Scientist,Entry,Remote,195000.0
+2023-02-27,Agentic AI Architect,Executive,Seattle,927000.0
+2022-12-12,Deep Learning Engineer,Entry,Austin,131000.0
+2024-09-03,Data Scientist,Executive,Seattle,632000.0
+2024-08-22,Machine Learning Engineer,Executive,Toronto,621000.0
+2024-09-29,Machine Learning Engineer,Senior,Remote,260000.0
+2023-12-10,Machine Learning Engineer,Senior,San Francisco Bay Area,472000.0
+2022-04-15,Data Scientist,Mid,Remote,161000.0
+2020-07-21,AI Product Manager,Senior,London,286000.0
+2020-05-02,Deep Learning Engineer,Mid,San Francisco Bay Area,239000.0
+2021-02-04,AI Research Scientist,Mid,New York,279000.0
+2022-02-05,Machine Learning Engineer,Senior,San Francisco Bay Area,433000.0
+2020-10-20,AI Product Manager,Mid,Toronto,167000.0
+2020-07-16,Computer Vision Engineer,Mid,Remote,181000.0
+2025-04-14,Machine Learning Engineer,Mid,San Francisco Bay Area,294000.0
+2025-12-31,Computer Vision Engineer,Mid,London,290000.0
+2021-08-31,AI Research Scientist,Senior,Remote,339000.0
+2023-02-21,Machine Learning Engineer,Mid,Remote,174000.0
+2020-07-05,AI Research Scientist,Executive,London,541000.0
+2024-11-29,AI Research Scientist,Senior,Emerging Hub,426000.0
+2021-10-21,Machine Learning Engineer,Senior,London,341000.0
+2025-05-09,Generative AI Developer,Mid,New York,365000.0
+2023-10-01,AI Product Manager,Senior,Remote,309000.0
+2025-06-09,Deep Learning Engineer,Entry,New York,272000.0
+2024-03-14,AI Research Scientist,Senior,New York,593000.0
+2020-05-26,Data Scientist,Entry,New York,155000.0
+2024-09-30,Deep Learning Engineer,Senior,Remote,371000.0
+2025-01-17,AI Research Scientist,Executive,Remote,611000.0
+2021-05-03,Machine Learning Engineer,Mid,New York,278000.0
+2025-05-13,AI Research Scientist,Mid,Seattle,457000.0
+2024-07-21,NLP Engineer,Senior,New York,428000.0
+2021-10-02,AI Research Scientist,Mid,London,255000.0
+2024-12-07,Machine Learning Engineer,Senior,Seattle,460000.0
+2025-05-23,NLP Engineer,Entry,Remote,126000.0
+2023-12-09,Machine Learning Engineer,Entry,New York,209000.0
+2024-06-22,Data Scientist,Executive,Seattle,680000.0
+2020-09-19,Machine Learning Engineer,Senior,San Francisco Bay Area,384000.0
+2024-11-22,Data Scientist,Senior,Seattle,423000.0
+2025-12-31,NLP Engineer,Mid,Remote,244000.0
+2021-09-15,AI Research Scientist,Senior,Seattle,528000.0
+2022-10-13,Machine Learning Engineer,Mid,San Francisco Bay Area,260000.0
+2022-05-30,AI Product Manager,Senior,New York,412000.0
+2025-08-11,AI Product Manager,Senior,Seattle,515000.0
+2023-08-20,AI Product Manager,Mid,San Francisco Bay Area,344000.0
+2021-03-28,Machine Learning Engineer,Mid,Seattle,209000.0
+2023-03-29,AI Research Scientist,Mid,London,299000.0
+2025-08-18,Agentic AI Architect,Senior,London,539000.0
+2024-08-09,NLP Engineer,Mid,New York,302000.0
+2023-02-28,Machine Learning Engineer,Senior,New York,444000.0
+2021-02-07,Machine Learning Engineer,Mid,Emerging Hub,129000.0
+2025-10-02,AI Research Scientist,Senior,New York,648000.0
+2024-08-23,AI Ethicist,Senior,Seattle,521000.0
+2021-09-19,AI Research Scientist,Mid,Seattle,358000.0
+2021-08-09,AI Research Scientist,Entry,New York,233000.0
+2024-07-06,Machine Learning Engineer,Entry,Remote,140000.0
+2023-12-14,Deep Learning Engineer,Senior,Seattle,439000.0
+2023-12-16,NLP Engineer,Senior,Toronto,348000.0
+2020-04-13,Data Scientist,Entry,San Francisco Bay Area,168000.0
+2020-09-10,NLP Engineer,Senior,New York,296000.0
+2024-02-05,Generative AI Developer,Mid,Remote,266000.0
+2020-04-08,Machine Learning Engineer,Mid,Seattle,198000.0
+2025-02-27,AI Research Scientist,Executive,London,764000.0
+2025-04-03,Data Scientist,Mid,Seattle,268000.0
+2022-05-27,NLP Engineer,Mid,Toronto,182000.0
+2020-12-03,Deep Learning Engineer,Entry,San Francisco Bay Area,156000.0
+2022-08-14,Deep Learning Engineer,Entry,Remote,97000.0
+2024-08-31,NLP Engineer,Mid,San Francisco Bay Area,309000.0
+2020-06-09,Data Scientist,Entry,Remote,99000.0
+2024-05-22,AI Ethicist,Senior,New York,457000.0
+2021-02-01,AI Research Scientist,Mid,Toronto,206000.0
+2023-07-24,Machine Learning Engineer,Mid,Seattle,332000.0
+2022-03-26,Computer Vision Engineer,Entry,Remote,125000.0
+2024-03-07,NLP Engineer,Mid,San Francisco Bay Area,296000.0
+2025-04-03,Data Scientist,Senior,San Francisco Bay Area,527000.0
+2023-11-16,AI Product Manager,Executive,New York,818000.0
+2023-03-04,AI Ethicist,Entry,San Francisco Bay Area,226000.0
+2023-05-03,Data Scientist,Senior,San Francisco Bay Area,398000.0
+2021-02-04,Agentic AI Architect,Mid,Remote,181000.0
+2021-10-01,Machine Learning Engineer,Mid,Emerging Hub,134000.0
+2021-04-04,Machine Learning Engineer,Mid,New York,223000.0
+2022-08-12,Machine Learning Engineer,Entry,Remote,116000.0
+2021-04-14,AI Product Manager,Entry,London,145000.0
+2022-11-11,Deep Learning Engineer,Senior,Seattle,445000.0
+2024-08-20,Machine Learning Engineer,Mid,Toronto,241000.0
+2025-09-16,Data Scientist,Executive,Austin,633000.0
+2021-07-16,Deep Learning Engineer,Mid,Emerging Hub,121000.0
+2024-12-04,Machine Learning Engineer,Entry,Seattle,199000.0
+2025-09-05,AI Product Manager,Senior,Austin,390000.0
+2020-08-13,NLP Engineer,Mid,San Francisco Bay Area,208000.0
+2022-03-08,AI Research Scientist,Mid,San Francisco Bay Area,388000.0
+2022-08-17,Generative AI Developer,Senior,San Francisco Bay Area,499000.0
+2024-02-13,Data Scientist,Executive,Emerging Hub,462000.0
+2021-03-28,Agentic AI Architect,Senior,Remote,266000.0
+2022-03-26,Deep Learning Engineer,Senior,Remote,279000.0
+2021-10-20,Deep Learning Engineer,Senior,London,325000.0
+2021-06-30,Machine Learning Engineer,Executive,Seattle,685000.0
+2023-04-30,AI Product Manager,Mid,San Francisco Bay Area,259000.0
+2020-01-17,Data Scientist,Entry,Seattle,143000.0
+2023-05-28,Machine Learning Engineer,Mid,New York,263000.0
+2022-12-05,Machine Learning Engineer,Mid,Remote,174000.0
+2025-11-16,Deep Learning Engineer,Senior,London,436000.0
+2024-11-03,AI Research Scientist,Senior,San Francisco Bay Area,647000.0
+2022-11-26,Computer Vision Engineer,Mid,San Francisco Bay Area,271000.0
+2020-10-28,AI Product Manager,Entry,San Francisco Bay Area,139000.0
+2020-06-29,Machine Learning Engineer,Senior,New York,379000.0
+2021-08-29,Computer Vision Engineer,Mid,Remote,212000.0
+2021-11-30,Machine Learning Engineer,Senior,Austin,315000.0
+2022-09-19,AI Product Manager,Mid,Remote,154000.0
+2023-02-13,NLP Engineer,Mid,New York,242000.0
+2020-07-09,AI Research Scientist,Entry,New York,217000.0
+2022-09-07,Computer Vision Engineer,Entry,San Francisco Bay Area,205000.0
+2025-06-29,Data Scientist,Senior,Remote,327000.0
+2023-03-30,AI Research Scientist,Executive,Remote,630000.0
+2020-05-07,NLP Engineer,Senior,San Francisco Bay Area,296000.0
+2025-08-27,AI Research Scientist,Entry,London,282000.0
+2024-12-21,Data Scientist,Mid,New York,316000.0
+2024-10-24,AI Research Scientist,Senior,Austin,451000.0
+2021-07-23,NLP Engineer,Senior,Remote,215000.0
+2023-09-08,Data Scientist,Entry,London,176000.0
+2025-03-10,Machine Learning Engineer,Entry,London,224000.0
+2021-09-17,Computer Vision Engineer,Senior,San Francisco Bay Area,394000.0
+2024-08-13,NLP Engineer,Mid,San Francisco Bay Area,295000.0
+2020-06-03,Machine Learning Engineer,Mid,San Francisco Bay Area,237000.0
+2023-11-10,Machine Learning Engineer,Entry,San Francisco Bay Area,259000.0
+2022-02-23,Machine Learning Engineer,Mid,Toronto,190000.0
+2020-09-02,Data Scientist,Senior,Toronto,271000.0
+2024-02-09,AI Research Scientist,Executive,San Francisco Bay Area,1134000.0
+2024-09-01,Computer Vision Engineer,Mid,Remote,212000.0
+2021-06-21,Deep Learning Engineer,Mid,San Francisco Bay Area,233000.0
+2025-03-05,Deep Learning Engineer,Entry,Seattle,189000.0
+2025-01-15,Data Scientist,Mid,Seattle,283000.0
+2022-07-09,AI Product Manager,Mid,New York,229000.0
+2021-06-08,AI Research Scientist,Senior,Seattle,514000.0
+2024-03-09,Agentic AI Architect,Mid,New York,410000.0
+2020-02-05,Deep Learning Engineer,Mid,New York,216000.0
+2021-11-15,Machine Learning Engineer,Entry,Emerging Hub,92000.0
+2020-01-20,Computer Vision Engineer,Mid,San Francisco Bay Area,270000.0
+2021-02-03,Data Scientist,Entry,San Francisco Bay Area,168000.0
+2022-08-29,Computer Vision Engineer,Entry,San Francisco Bay Area,209000.0
+2025-03-21,Machine Learning Engineer,Executive,Austin,632000.0
+2023-03-12,Machine Learning Engineer,Mid,San Francisco Bay Area,294000.0
+2023-01-20,AI Product Manager,Mid,Remote,188000.0
+2022-04-13,Machine Learning Engineer,Senior,London,319000.0
+2024-12-28,AI Product Manager,Executive,London,762000.0
+2025-06-05,Data Scientist,Mid,London,237000.0
+2022-05-03,Deep Learning Engineer,Senior,San Francisco Bay Area,382000.0
+2020-02-20,Computer Vision Engineer,Mid,San Francisco Bay Area,258000.0
+2021-07-28,AI Research Scientist,Mid,Seattle,327000.0
+2023-02-22,Data Scientist,Mid,London,299000.0
+2024-09-11,Machine Learning Engineer,Senior,Seattle,479000.0
+2021-11-12,Machine Learning Engineer,Senior,San Francisco Bay Area,484000.0
+2022-04-17,Data Scientist,Mid,Emerging Hub,125000.0
+2022-12-13,Deep Learning Engineer,Entry,San Francisco Bay Area,175000.0
+2024-05-14,Generative AI Developer,Senior,Remote,439000.0
+2020-01-05,AI Product Manager,Entry,Remote,85000.0
+2023-01-31,NLP Engineer,Mid,Seattle,261000.0
+2023-05-04,NLP Engineer,Senior,San Francisco Bay Area,515000.0
+2022-02-12,Deep Learning Engineer,Senior,San Francisco Bay Area,437000.0
+2022-05-26,Data Scientist,Senior,Austin,318000.0
+2022-09-18,AI Ethicist,Senior,Austin,312000.0
+2020-02-16,Computer Vision Engineer,Mid,Remote,145000.0
+2020-09-25,Deep Learning Engineer,Senior,Remote,247000.0
+2021-01-04,Machine Learning Engineer,Senior,Austin,269000.0
+2021-09-27,Data Scientist,Entry,San Francisco Bay Area,190000.0
+2023-02-03,AI Research Scientist,Entry,Seattle,277000.0
+2024-08-20,AI Product Manager,Mid,Remote,196000.0
+2024-08-09,AI Research Scientist,Mid,Seattle,394000.0
+2021-10-18,Data Scientist,Senior,San Francisco Bay Area,425000.0
+2020-04-29,Agentic AI Architect,Senior,Toronto,341000.0
+2022-04-10,Machine Learning Engineer,Entry,New York,196000.0
+2024-12-15,Data Scientist,Entry,Remote,133000.0
+2022-12-17,Machine Learning Engineer,Executive,Austin,502000.0
+2025-05-28,Computer Vision Engineer,Entry,San Francisco Bay Area,231000.0
+2023-10-01,AI Ethicist,Mid,Remote,172000.0
+2022-01-10,Data Scientist,Mid,Seattle,206000.0
+2020-04-26,AI Product Manager,Mid,Seattle,156000.0
+2025-01-27,Data Scientist,Entry,New York,250000.0
+2023-02-24,AI Ethicist,Entry,San Francisco Bay Area,175000.0
+2025-04-15,NLP Engineer,Entry,New York,264000.0
+2022-10-09,NLP Engineer,Mid,San Francisco Bay Area,300000.0
+2024-07-22,Machine Learning Engineer,Mid,New York,287000.0
+2022-12-17,Generative AI Developer,Mid,New York,366000.0
+2021-09-25,Computer Vision Engineer,Senior,Remote,263000.0
+2021-05-27,Data Scientist,Senior,Remote,220000.0
+2023-01-24,NLP Engineer,Entry,San Francisco Bay Area,203000.0
+2023-02-15,Data Scientist,Mid,New York,243000.0
+2021-07-13,AI Product Manager,Senior,New York,398000.0
+2021-05-02,Machine Learning Engineer,Mid,San Francisco Bay Area,233000.0
+2022-06-15,Computer Vision Engineer,Mid,Remote,168000.0
+2023-04-27,AI Research Scientist,Senior,Toronto,401000.0
+2021-12-04,Machine Learning Engineer,Senior,San Francisco Bay Area,416000.0
+2024-01-10,Machine Learning Engineer,Senior,New York,534000.0
+2021-08-03,Machine Learning Engineer,Mid,San Francisco Bay Area,249000.0
+2020-06-02,AI Research Scientist,Senior,Austin,403000.0
+2024-08-06,Data Scientist,Mid,San Francisco Bay Area,337000.0
+2022-09-23,Deep Learning Engineer,Senior,Emerging Hub,282000.0
+2023-05-28,Data Scientist,Mid,Remote,176000.0
+2022-12-28,Data Scientist,Entry,New York,203000.0
+2022-10-05,Computer Vision Engineer,Senior,London,354000.0
+2025-11-11,Machine Learning Engineer,Mid,Remote,164000.0
+2024-11-08,AI Ethicist,Mid,London,238000.0
+2022-08-15,AI Product Manager,Executive,San Francisco Bay Area,729000.0
+2021-03-28,Deep Learning Engineer,Entry,New York,174000.0
+2023-05-12,Deep Learning Engineer,Mid,Remote,160000.0
+2021-07-04,AI Product Manager,Entry,Austin,139000.0
+2024-06-23,Machine Learning Engineer,Senior,Austin,393000.0
+2023-08-05,Machine Learning Engineer,Senior,Remote,291000.0
+2024-10-23,Machine Learning Engineer,Mid,Remote,218000.0
+2020-12-22,NLP Engineer,Senior,Remote,252000.0
+2025-09-01,Machine Learning Engineer,Mid,San Francisco Bay Area,347000.0
+2024-11-20,Deep Learning Engineer,Senior,London,397000.0
+2024-11-16,Agentic AI Architect,Mid,Toronto,324000.0
+2024-06-19,AI Product Manager,Mid,Remote,207000.0
+2022-10-12,AI Research Scientist,Executive,Austin,591000.0
+2023-09-10,Machine Learning Engineer,Mid,San Francisco Bay Area,306000.0
+2021-05-30,AI Product Manager,Entry,Remote,99000.0
+2020-12-01,Deep Learning Engineer,Mid,Toronto,151000.0
+2024-11-17,Machine Learning Engineer,Executive,San Francisco Bay Area,766000.0
+2021-05-11,Machine Learning Engineer,Mid,New York,235000.0
+2022-06-14,AI Ethicist,Entry,San Francisco Bay Area,201000.0
+2022-05-01,Deep Learning Engineer,Mid,Seattle,243000.0
+2024-08-14,NLP Engineer,Mid,San Francisco Bay Area,309000.0
+2025-04-15,AI Product Manager,Entry,New York,215000.0
+2024-04-17,Deep Learning Engineer,Senior,London,443000.0
+2022-08-14,AI Research Scientist,Executive,Austin,504000.0
+2024-06-24,Data Scientist,Mid,Austin,230000.0
+2023-07-15,Data Scientist,Mid,Remote,215000.0
+2023-12-11,Data Scientist,Mid,Seattle,301000.0
+2023-04-06,NLP Engineer,Entry,San Francisco Bay Area,235000.0
+2022-12-02,Deep Learning Engineer,Senior,Remote,226000.0
+2020-10-11,AI Product Manager,Mid,San Francisco Bay Area,211000.0
+2020-01-12,Data Scientist,Mid,Emerging Hub,133000.0
+2024-06-18,Deep Learning Engineer,Senior,Remote,363000.0
+2022-01-23,Deep Learning Engineer,Mid,London,191000.0
+2025-09-13,Deep Learning Engineer,Senior,Emerging Hub,296000.0
+2020-03-30,Computer Vision Engineer,Entry,San Francisco Bay Area,170000.0
+2022-02-14,Machine Learning Engineer,Senior,Seattle,337000.0
+2024-06-13,AI Research Scientist,Executive,Austin,813000.0
+2021-02-21,Machine Learning Engineer,Senior,New York,276000.0
+2020-04-24,Data Scientist,Executive,Remote,377000.0
+2021-09-08,AI Research Scientist,Entry,San Francisco Bay Area,215000.0
+2022-04-05,Deep Learning Engineer,Mid,London,208000.0
+2024-07-07,Generative AI Developer,Senior,London,565000.0
+2024-02-25,Deep Learning Engineer,Mid,Austin,242000.0
+2021-02-16,Computer Vision Engineer,Mid,Seattle,230000.0
+2021-12-29,AI Research Scientist,Mid,New York,351000.0
+2021-11-06,Deep Learning Engineer,Entry,Remote,98000.0
+2025-03-07,Machine Learning Engineer,Mid,San Francisco Bay Area,342000.0
+2023-01-27,Data Scientist,Entry,Remote,117000.0
+2024-04-20,Data Scientist,Senior,London,438000.0
+2022-09-04,AI Research Scientist,Mid,Remote,241000.0
+2022-10-05,Machine Learning Engineer,Entry,Toronto,147000.0
+2025-11-13,Machine Learning Engineer,Mid,Seattle,390000.0
+2024-08-14,Data Scientist,Mid,London,292000.0
+2020-02-06,Agentic AI Architect,Senior,Remote,285000.0
+2024-03-28,Data Scientist,Mid,New York,291000.0
+2022-05-22,AI Research Scientist,Mid,Emerging Hub,210000.0
+2024-12-26,Machine Learning Engineer,Senior,New York,492000.0
+2023-07-20,Deep Learning Engineer,Mid,San Francisco Bay Area,317000.0
+2025-10-10,Data Scientist,Entry,New York,188000.0
+2021-08-18,Machine Learning Engineer,Mid,Emerging Hub,173000.0
+2025-03-18,AI Research Scientist,Executive,Seattle,1029000.0
+2021-12-29,Machine Learning Engineer,Mid,Remote,139000.0
+2023-09-27,Machine Learning Engineer,Mid,Remote,171000.0
+2021-01-31,Machine Learning Engineer,Entry,New York,132000.0
+2021-11-29,Machine Learning Engineer,Entry,San Francisco Bay Area,166000.0
+2024-06-23,Machine Learning Engineer,Mid,Toronto,215000.0
+2021-01-30,Data Scientist,Mid,Seattle,266000.0
+2020-03-16,NLP Engineer,Entry,Remote,106000.0
+2020-09-21,Deep Learning Engineer,Executive,New York,569000.0
+2024-12-24,AI Research Scientist,Senior,New York,563000.0
+2021-12-18,Data Scientist,Mid,Remote,150000.0
+2022-04-30,Generative AI Developer,Senior,New York,476000.0
+2023-10-22,Data Scientist,Entry,New York,188000.0
+2020-05-23,Machine Learning Engineer,Mid,New York,209000.0
+2022-06-03,Deep Learning Engineer,Senior,New York,389000.0
+2021-01-30,Machine Learning Engineer,Senior,London,301000.0
+2024-02-01,Data Scientist,Senior,Remote,283000.0
+2023-03-13,AI Research Scientist,Mid,New York,355000.0
+2022-11-28,AI Product Manager,Executive,London,552000.0
+2025-11-26,AI Research Scientist,Entry,Austin,210000.0
+2022-12-01,Computer Vision Engineer,Senior,Seattle,417000.0
+2023-04-24,Agentic AI Architect,Executive,Seattle,872000.0
+2021-09-25,Machine Learning Engineer,Entry,Remote,98000.0
+2023-03-02,Data Scientist,Senior,Toronto,293000.0
+2023-05-23,Data Scientist,Entry,London,180000.0
+2022-01-02,Data Scientist,Mid,Austin,176000.0
+2020-08-22,Data Scientist,Mid,San Francisco Bay Area,208000.0
+2022-01-20,AI Ethicist,Mid,Austin,191000.0
+2022-08-11,Computer Vision Engineer,Executive,London,595000.0
+2024-03-22,Deep Learning Engineer,Senior,London,475000.0
+2023-04-12,Data Scientist,Mid,New York,290000.0
+2024-08-03,NLP Engineer,Senior,San Francisco Bay Area,562000.0
+2023-04-06,Generative AI Developer,Executive,San Francisco Bay Area,974000.0
+2023-11-17,NLP Engineer,Entry,Emerging Hub,114000.0
+2023-05-02,Machine Learning Engineer,Executive,New York,729000.0
+2024-03-20,Deep Learning Engineer,Entry,New York,206000.0
+2025-09-07,Machine Learning Engineer,Senior,San Francisco Bay Area,569000.0
+2023-12-16,Data Scientist,Mid,San Francisco Bay Area,277000.0
+2024-02-28,Machine Learning Engineer,Entry,Toronto,159000.0
+2023-10-20,Deep Learning Engineer,Mid,London,242000.0
+2025-01-30,Computer Vision Engineer,Senior,London,433000.0
+2023-09-27,Machine Learning Engineer,Mid,Seattle,278000.0
+2021-05-14,Data Scientist,Entry,Toronto,119000.0
+2024-08-07,AI Research Scientist,Mid,San Francisco Bay Area,438000.0
+2021-05-25,Data Scientist,Executive,San Francisco Bay Area,600000.0
+2020-08-04,Machine Learning Engineer,Mid,New York,189000.0
+2023-08-17,Data Scientist,Mid,Seattle,231000.0
+2023-03-01,NLP Engineer,Mid,Seattle,275000.0
+2025-01-01,Machine Learning Engineer,Entry,Austin,170000.0
+2024-12-15,Machine Learning Engineer,Senior,Austin,326000.0
+2023-04-20,Data Scientist,Senior,Remote,287000.0
+2020-03-31,Generative AI Developer,Mid,New York,276000.0
+2021-12-14,Deep Learning Engineer,Mid,San Francisco Bay Area,249000.0
+2025-02-24,Computer Vision Engineer,Senior,Seattle,503000.0
+2020-02-08,Data Scientist,Mid,Emerging Hub,146000.0
+2020-06-21,Deep Learning Engineer,Senior,London,338000.0
+2021-10-14,Machine Learning Engineer,Senior,Toronto,283000.0
+2022-01-23,Deep Learning Engineer,Senior,San Francisco Bay Area,410000.0
+2023-05-28,AI Ethicist,Mid,London,241000.0
+2022-12-17,Deep Learning Engineer,Mid,San Francisco Bay Area,291000.0
+2024-08-10,AI Product Manager,Executive,London,634000.0
+2021-03-31,Computer Vision Engineer,Mid,Remote,157000.0
+2022-04-08,Machine Learning Engineer,Senior,Emerging Hub,202000.0
+2022-06-13,AI Ethicist,Mid,London,222000.0
+2023-10-16,Machine Learning Engineer,Senior,New York,465000.0
+2025-05-12,AI Research Scientist,Mid,Remote,263000.0
+2025-06-19,Machine Learning Engineer,Entry,Austin,181000.0
+2020-07-08,Machine Learning Engineer,Entry,San Francisco Bay Area,150000.0
+2021-05-19,Data Scientist,Senior,New York,325000.0
+2023-04-29,Data Scientist,Senior,Seattle,436000.0
+2024-03-11,AI Research Scientist,Mid,New York,352000.0
+2022-04-03,Deep Learning Engineer,Mid,New York,210000.0
+2022-07-17,Machine Learning Engineer,Senior,London,312000.0
+2022-07-22,Machine Learning Engineer,Entry,New York,166000.0
+2023-02-14,Deep Learning Engineer,Mid,San Francisco Bay Area,309000.0
+2020-05-13,Data Scientist,Entry,London,137000.0
+2025-10-06,Computer Vision Engineer,Entry,Remote,144000.0
+2021-11-15,Deep Learning Engineer,Mid,Austin,184000.0
+2025-01-26,AI Product Manager,Mid,Seattle,354000.0
+2022-03-25,Computer Vision Engineer,Entry,Remote,131000.0
+2023-03-18,Data Scientist,Mid,Remote,161000.0
+2020-03-20,Computer Vision Engineer,Mid,Seattle,240000.0
+2020-07-21,Data Scientist,Mid,San Francisco Bay Area,232000.0
+2023-06-06,Data Scientist,Mid,Toronto,218000.0
+2024-08-26,NLP Engineer,Senior,Remote,310000.0
+2023-06-04,Data Scientist,Entry,Emerging Hub,133000.0
+2024-08-09,NLP Engineer,Mid,Remote,179000.0
+2024-04-04,NLP Engineer,Entry,Austin,163000.0
+2025-09-25,AI Product Manager,Entry,London,229000.0
+2023-06-10,AI Ethicist,Mid,San Francisco Bay Area,231000.0
+2024-03-29,Data Scientist,Mid,Seattle,290000.0
+2023-03-12,Data Scientist,Senior,New York,407000.0
+2023-10-28,Deep Learning Engineer,Mid,Austin,242000.0
+2021-04-15,Data Scientist,Executive,London,561000.0
+2022-11-01,Deep Learning Engineer,Entry,Toronto,148000.0
+2023-09-15,Computer Vision Engineer,Entry,Seattle,205000.0
+2022-08-25,Computer Vision Engineer,Entry,London,160000.0
+2020-12-23,Data Scientist,Entry,San Francisco Bay Area,167000.0
+2021-10-29,Machine Learning Engineer,Mid,New York,247000.0
+2021-01-07,Data Scientist,Senior,Remote,277000.0
+2022-10-28,Machine Learning Engineer,Entry,Austin,137000.0
+2023-02-19,AI Product Manager,Executive,Emerging Hub,386000.0
+2023-10-03,Data Scientist,Senior,Seattle,440000.0
+2020-03-30,Machine Learning Engineer,Mid,New York,237000.0
+2021-06-23,Machine Learning Engineer,Entry,Seattle,172000.0
+2022-05-18,Deep Learning Engineer,Entry,New York,199000.0
+2020-02-10,Deep Learning Engineer,Entry,Remote,112000.0
+2022-01-09,Data Scientist,Entry,Austin,149000.0
+2025-04-30,Machine Learning Engineer,Mid,Remote,190000.0
+2023-05-09,Data Scientist,Mid,Seattle,323000.0
+2022-07-17,Data Scientist,Mid,Remote,197000.0
+2025-07-29,Computer Vision Engineer,Executive,San Francisco Bay Area,866000.0
+2022-07-13,Deep Learning Engineer,Senior,Remote,234000.0
+2024-04-30,Data Scientist,Executive,Seattle,627000.0
+2021-01-24,Machine Learning Engineer,Entry,Seattle,167000.0
+2024-06-05,Agentic AI Architect,Mid,London,312000.0
+2020-09-12,AI Research Scientist,Mid,Remote,162000.0
+2021-12-09,Computer Vision Engineer,Entry,San Francisco Bay Area,159000.0
+2025-01-12,Machine Learning Engineer,Entry,New York,212000.0
+2025-04-28,AI Research Scientist,Senior,Remote,440000.0
+2020-01-10,Machine Learning Engineer,Senior,New York,382000.0
+2022-03-08,AI Research Scientist,Mid,San Francisco Bay Area,363000.0
+2022-05-26,Generative AI Developer,Mid,New York,316000.0
+2022-10-25,Data Scientist,Mid,New York,271000.0
+2022-10-12,Machine Learning Engineer,Entry,Remote,128000.0
+2024-12-29,Machine Learning Engineer,Mid,Remote,221000.0
+2021-01-08,Data Scientist,Entry,London,141000.0
+2020-08-11,Machine Learning Engineer,Entry,Emerging Hub,105000.0
+2023-06-16,Machine Learning Engineer,Executive,New York,746000.0
+2024-12-07,NLP Engineer,Mid,San Francisco Bay Area,332000.0
+2022-05-02,AI Research Scientist,Senior,Seattle,511000.0
+2020-03-03,Data Scientist,Mid,New York,235000.0
+2023-05-25,AI Ethicist,Mid,San Francisco Bay Area,271000.0
+2021-11-19,Machine Learning Engineer,Mid,Remote,140000.0
+2024-01-24,Generative AI Developer,Entry,Remote,153000.0
+2024-06-21,Data Scientist,Entry,Seattle,196000.0
+2025-11-22,AI Product Manager,Senior,London,482000.0
+2021-05-25,Deep Learning Engineer,Senior,Toronto,259000.0
+2021-01-19,NLP Engineer,Mid,Remote,155000.0
+2021-02-08,Agentic AI Architect,Mid,Remote,189000.0
+2021-06-01,Data Scientist,Executive,London,486000.0
+2021-04-20,Generative AI Developer,Entry,Remote,130000.0
+2025-06-23,Data Scientist,Mid,London,275000.0
+2024-07-26,Data Scientist,Mid,London,254000.0
+2025-03-08,Data Scientist,Senior,San Francisco Bay Area,549000.0
+2023-12-31,AI Research Scientist,Executive,San Francisco Bay Area,1019000.0
+2021-12-14,Machine Learning Engineer,Mid,London,208000.0
+2020-03-23,Deep Learning Engineer,Senior,Seattle,289000.0
+2023-03-14,AI Research Scientist,Senior,San Francisco Bay Area,654000.0
+2025-03-16,NLP Engineer,Mid,Toronto,229000.0
+2025-08-10,AI Product Manager,Mid,San Francisco Bay Area,349000.0
+2020-02-20,Data Scientist,Mid,London,216000.0
+2021-11-15,Data Scientist,Executive,London,577000.0
+2021-12-17,Data Scientist,Entry,Emerging Hub,110000.0
+2024-01-09,Machine Learning Engineer,Senior,New York,452000.0
+2021-03-24,Machine Learning Engineer,Mid,San Francisco Bay Area,246000.0
+2022-05-30,Data Scientist,Senior,London,353000.0
+2021-05-02,Data Scientist,Mid,Remote,163000.0
+2024-12-28,Generative AI Developer,Mid,Emerging Hub,286000.0
+2025-09-12,Deep Learning Engineer,Senior,New York,658000.0
+2025-11-12,Data Scientist,Senior,Seattle,536000.0
+2024-04-23,Deep Learning Engineer,Senior,Remote,248000.0
+2020-09-06,Machine Learning Engineer,Entry,San Francisco Bay Area,154000.0
+2021-11-04,Data Scientist,Senior,Austin,367000.0
+2021-03-13,Deep Learning Engineer,Entry,New York,177000.0
+2025-12-05,AI Research Scientist,Mid,San Francisco Bay Area,482000.0
+2022-02-09,Data Scientist,Mid,Seattle,244000.0
+2020-09-24,Agentic AI Architect,Mid,Seattle,257000.0
+2025-06-07,AI Product Manager,Mid,Austin,303000.0
+2022-12-13,Deep Learning Engineer,Executive,Remote,406000.0
+2020-08-23,Deep Learning Engineer,Entry,Seattle,170000.0
+2021-01-23,Deep Learning Engineer,Senior,Remote,210000.0
+2022-02-01,Machine Learning Engineer,Mid,San Francisco Bay Area,259000.0
+2025-01-22,Data Scientist,Entry,London,212000.0
+2021-09-15,Machine Learning Engineer,Entry,San Francisco Bay Area,179000.0
+2023-06-06,AI Research Scientist,Executive,Remote,574000.0
+2021-07-31,AI Research Scientist,Senior,Remote,323000.0
+2025-10-23,Machine Learning Engineer,Executive,Austin,576000.0
+2021-03-10,Generative AI Developer,Executive,Remote,430000.0
+2025-11-20,AI Ethicist,Mid,Austin,285000.0
+2022-02-02,Computer Vision Engineer,Mid,Emerging Hub,143000.0
+2023-08-22,AI Research Scientist,Senior,Toronto,448000.0
+2025-11-15,AI Product Manager,Mid,Remote,247000.0
+2023-09-20,Machine Learning Engineer,Mid,London,274000.0
+2021-03-22,NLP Engineer,Mid,San Francisco Bay Area,210000.0
+2025-07-10,Machine Learning Engineer,Mid,London,261000.0
+2023-08-24,NLP Engineer,Mid,San Francisco Bay Area,313000.0
+2020-09-05,Data Scientist,Entry,London,146000.0
+2020-06-14,AI Product Manager,Mid,New York,273000.0
+2023-09-20,Generative AI Developer,Mid,Austin,266000.0
+2022-10-16,Machine Learning Engineer,Mid,San Francisco Bay Area,313000.0
+2021-06-25,AI Research Scientist,Mid,San Francisco Bay Area,339000.0
+2022-01-28,Agentic AI Architect,Senior,New York,427000.0
+2025-10-29,AI Research Scientist,Entry,Emerging Hub,174000.0
+2025-12-20,AI Product Manager,Mid,New York,342000.0
+2022-03-07,Deep Learning Engineer,Senior,New York,331000.0
+2020-05-17,Data Scientist,Mid,Toronto,129000.0
+2023-09-15,Data Scientist,Mid,Austin,188000.0
+2025-02-18,Machine Learning Engineer,Senior,Seattle,504000.0
+2020-03-09,NLP Engineer,Mid,New York,204000.0
+2025-10-01,Data Scientist,Senior,Seattle,486000.0
+2024-01-13,AI Research Scientist,Senior,Emerging Hub,332000.0
+2020-07-23,AI Research Scientist,Senior,San Francisco Bay Area,415000.0
+2025-12-13,Deep Learning Engineer,Mid,New York,318000.0
+2020-02-12,AI Product Manager,Entry,San Francisco Bay Area,135000.0
+2025-03-21,Agentic AI Architect,Mid,Seattle,460000.0
+2025-11-28,Data Scientist,Mid,Remote,261000.0
+2022-01-30,NLP Engineer,Mid,Seattle,195000.0
+2025-11-12,NLP Engineer,Mid,San Francisco Bay Area,337000.0
+2025-06-17,Deep Learning Engineer,Mid,New York,308000.0
+2025-04-19,Generative AI Developer,Entry,San Francisco Bay Area,308000.0
+2022-06-18,Machine Learning Engineer,Mid,San Francisco Bay Area,300000.0
+2020-12-25,Machine Learning Engineer,Mid,Remote,144000.0
+2024-09-15,AI Product Manager,Senior,Remote,314000.0
+2020-10-07,Data Scientist,Entry,Remote,144000.0
+2025-03-02,AI Product Manager,Mid,Remote,207000.0
+2021-10-28,AI Product Manager,Executive,Austin,577000.0
+2020-04-02,Machine Learning Engineer,Entry,San Francisco Bay Area,173000.0
+2021-11-02,AI Product Manager,Mid,Remote,154000.0
+2025-05-23,Data Scientist,Entry,Remote,141000.0
+2020-03-01,AI Research Scientist,Senior,Remote,291000.0
+2022-10-25,Deep Learning Engineer,Mid,London,202000.0
+2024-01-29,AI Ethicist,Mid,Seattle,264000.0
+2021-08-26,Machine Learning Engineer,Mid,Remote,153000.0
+2021-11-12,AI Research Scientist,Senior,Toronto,375000.0
+2023-11-29,Computer Vision Engineer,Entry,Emerging Hub,146000.0
+2021-06-07,Computer Vision Engineer,Entry,San Francisco Bay Area,171000.0
+2025-05-22,Computer Vision Engineer,Senior,Seattle,524000.0
+2023-01-06,Machine Learning Engineer,Mid,Seattle,226000.0
+2024-10-19,Data Scientist,Senior,Remote,355000.0
+2025-01-10,Data Scientist,Mid,San Francisco Bay Area,279000.0
+2025-09-25,NLP Engineer,Senior,San Francisco Bay Area,593000.0
+2023-02-18,Data Scientist,Mid,Emerging Hub,159000.0
+2022-12-15,Machine Learning Engineer,Senior,San Francisco Bay Area,438000.0
+2020-04-16,Generative AI Developer,Executive,Remote,453000.0
+2020-02-17,Machine Learning Engineer,Mid,New York,187000.0
+2020-12-02,Agentic AI Architect,Entry,Remote,124000.0
+2022-11-15,Computer Vision Engineer,Mid,London,248000.0
+2023-07-04,NLP Engineer,Entry,Remote,132000.0
+2025-08-17,Data Scientist,Mid,Remote,210000.0
+2021-09-16,Machine Learning Engineer,Mid,San Francisco Bay Area,268000.0
+2025-03-05,Computer Vision Engineer,Mid,San Francisco Bay Area,339000.0
+2023-06-30,AI Product Manager,Mid,Seattle,254000.0
+2024-09-11,Computer Vision Engineer,Mid,Austin,310000.0
+2020-10-29,Machine Learning Engineer,Senior,Remote,253000.0
+2021-09-30,NLP Engineer,Entry,New York,174000.0
+2020-02-25,NLP Engineer,Entry,Austin,115000.0
+2021-12-26,Deep Learning Engineer,Entry,San Francisco Bay Area,205000.0
+2021-06-09,NLP Engineer,Mid,Remote,145000.0
+2021-04-18,AI Product Manager,Mid,Emerging Hub,128000.0
+2020-01-28,Deep Learning Engineer,Mid,Seattle,250000.0
+2025-10-26,Machine Learning Engineer,Mid,New York,330000.0
+2020-12-30,AI Research Scientist,Senior,San Francisco Bay Area,458000.0
+2021-06-09,Machine Learning Engineer,Entry,London,146000.0
+2023-08-28,Data Scientist,Senior,London,413000.0
+2022-06-01,Data Scientist,Senior,San Francisco Bay Area,454000.0
+2022-10-27,Machine Learning Engineer,Senior,New York,452000.0
+2022-10-23,Data Scientist,Executive,Seattle,576000.0
+2024-07-04,Machine Learning Engineer,Entry,London,203000.0
+2022-07-07,NLP Engineer,Entry,London,156000.0
+2024-11-09,Generative AI Developer,Senior,San Francisco Bay Area,674000.0
+2024-03-11,Machine Learning Engineer,Mid,Remote,219000.0
+2025-03-21,Generative AI Developer,Mid,Toronto,322000.0
+2023-04-30,AI Research Scientist,Senior,New York,574000.0
+2024-07-12,Data Scientist,Senior,San Francisco Bay Area,411000.0
+2021-04-29,Machine Learning Engineer,Executive,Remote,386000.0
+2025-09-06,AI Research Scientist,Executive,Emerging Hub,589000.0
+2021-12-14,NLP Engineer,Senior,Seattle,413000.0
+2022-11-28,Computer Vision Engineer,Mid,Seattle,290000.0
+2025-05-30,Machine Learning Engineer,Senior,San Francisco Bay Area,518000.0
+2023-07-20,Machine Learning Engineer,Entry,London,160000.0
+2023-06-08,Data Scientist,Mid,San Francisco Bay Area,343000.0
+2025-11-03,Data Scientist,Senior,New York,490000.0
+2020-05-05,Machine Learning Engineer,Mid,Austin,154000.0
+2021-06-20,Data Scientist,Mid,London,188000.0
+2025-09-03,NLP Engineer,Entry,New York,221000.0
+2024-05-22,AI Ethicist,Senior,New York,425000.0
+2020-03-07,Data Scientist,Mid,London,202000.0
+2020-08-20,AI Ethicist,Senior,San Francisco Bay Area,297000.0
+2025-11-26,Data Scientist,Mid,San Francisco Bay Area,323000.0
+2023-03-15,AI Research Scientist,Senior,Remote,366000.0
+2025-11-28,Machine Learning Engineer,Senior,San Francisco Bay Area,567000.0
+2020-04-20,Deep Learning Engineer,Mid,Toronto,187000.0
+2024-02-02,Agentic AI Architect,Mid,Remote,293000.0
+2025-09-12,Deep Learning Engineer,Mid,Seattle,279000.0
+2021-09-14,Data Scientist,Executive,New York,496000.0
+2024-03-21,Deep Learning Engineer,Senior,London,398000.0
+2023-07-29,Machine Learning Engineer,Executive,Remote,431000.0
+2024-10-27,AI Product Manager,Mid,Remote,180000.0
+2025-05-29,AI Research Scientist,Senior,Toronto,478000.0
+2022-05-26,Data Scientist,Senior,San Francisco Bay Area,434000.0
+2025-06-12,Deep Learning Engineer,Senior,Austin,371000.0
+2023-08-05,Deep Learning Engineer,Executive,New York,654000.0
+2023-12-31,Machine Learning Engineer,Mid,New York,265000.0
+2024-09-29,Computer Vision Engineer,Entry,San Francisco Bay Area,221000.0
+2024-05-24,Machine Learning Engineer,Senior,San Francisco Bay Area,522000.0
+2024-03-06,Computer Vision Engineer,Senior,Remote,274000.0
+2024-06-18,NLP Engineer,Mid,New York,278000.0
+2023-03-06,NLP Engineer,Mid,Seattle,259000.0
+2022-01-28,Deep Learning Engineer,Mid,New York,246000.0
+2020-08-30,AI Research Scientist,Mid,Remote,197000.0
+2022-11-29,Machine Learning Engineer,Mid,Toronto,236000.0
+2020-08-16,NLP Engineer,Senior,Seattle,368000.0
+2022-07-08,Data Scientist,Senior,San Francisco Bay Area,456000.0
+2023-05-31,AI Research Scientist,Mid,Seattle,346000.0
+2020-01-06,Data Scientist,Mid,Remote,128000.0
+2021-04-12,Machine Learning Engineer,Mid,London,191000.0
+2024-10-21,Deep Learning Engineer,Entry,London,176000.0
+2020-03-15,Machine Learning Engineer,Senior,London,303000.0
+2020-01-04,Computer Vision Engineer,Executive,New York,448000.0
+2025-02-13,Data Scientist,Mid,Remote,221000.0
+2021-10-07,Machine Learning Engineer,Senior,London,326000.0
+2020-04-27,AI Research Scientist,Senior,San Francisco Bay Area,505000.0
+2024-06-17,Machine Learning Engineer,Senior,San Francisco Bay Area,463000.0
+2025-07-14,Data Scientist,Entry,London,183000.0
+2022-08-04,Computer Vision Engineer,Executive,Remote,413000.0
+2024-01-04,Machine Learning Engineer,Mid,Seattle,275000.0
+2020-07-12,AI Product Manager,Mid,Remote,159000.0
+2022-04-26,Machine Learning Engineer,Entry,Remote,130000.0
+2023-11-16,Machine Learning Engineer,Mid,Seattle,343000.0
+2023-12-29,Computer Vision Engineer,Entry,San Francisco Bay Area,207000.0
+2024-07-26,Data Scientist,Mid,San Francisco Bay Area,228000.0
+2023-12-04,Machine Learning Engineer,Mid,Toronto,201000.0
+2023-02-15,Data Scientist,Senior,San Francisco Bay Area,460000.0
+2024-12-15,Data Scientist,Senior,New York,521000.0
+2021-12-24,AI Product Manager,Mid,London,219000.0
+2020-08-12,Data Scientist,Senior,Toronto,242000.0
+2021-06-15,NLP Engineer,Senior,San Francisco Bay Area,469000.0
+2020-04-22,AI Product Manager,Senior,New York,305000.0
+2025-12-27,Data Scientist,Entry,New York,232000.0
+2021-07-12,AI Ethicist,Senior,London,290000.0
+2025-08-10,Data Scientist,Executive,Remote,542000.0
+2025-11-07,Generative AI Developer,Senior,San Francisco Bay Area,846000.0
+2021-10-15,Machine Learning Engineer,Mid,Remote,159000.0
+2020-11-15,Computer Vision Engineer,Mid,Austin,178000.0
+2024-04-22,AI Research Scientist,Senior,London,438000.0
+2025-01-02,Data Scientist,Mid,Austin,241000.0
+2025-04-01,Deep Learning Engineer,Entry,New York,254000.0
+2020-05-18,Computer Vision Engineer,Mid,San Francisco Bay Area,226000.0
+2025-07-19,Machine Learning Engineer,Senior,Austin,393000.0
+2022-06-20,Machine Learning Engineer,Senior,London,387000.0
+2021-11-20,Computer Vision Engineer,Entry,Austin,135000.0
+2025-08-01,Deep Learning Engineer,Executive,Seattle,924000.0
+2020-01-10,Generative AI Developer,Mid,Remote,161000.0
+2020-09-17,NLP Engineer,Senior,London,324000.0
+2025-04-26,Generative AI Developer,Senior,San Francisco Bay Area,813000.0
+2024-07-31,Computer Vision Engineer,Senior,New York,519000.0
+2025-08-22,Data Scientist,Executive,Remote,449000.0
+2023-04-06,Machine Learning Engineer,Mid,Remote,170000.0
+2024-06-07,NLP Engineer,Senior,New York,455000.0
+2020-11-16,Deep Learning Engineer,Entry,Remote,119000.0
+2023-09-04,Machine Learning Engineer,Senior,Seattle,385000.0
+2024-06-24,Data Scientist,Senior,New York,421000.0
+2025-06-17,Generative AI Developer,Senior,Remote,372000.0
+2025-04-27,AI Research Scientist,Mid,Remote,253000.0
+2025-07-31,Data Scientist,Senior,Austin,358000.0
+2023-01-23,AI Research Scientist,Entry,Remote,193000.0
+2024-05-23,Machine Learning Engineer,Entry,San Francisco Bay Area,211000.0
+2020-08-23,Data Scientist,Senior,Remote,248000.0
+2025-05-23,Data Scientist,Mid,Seattle,319000.0
+2020-11-29,Machine Learning Engineer,Senior,San Francisco Bay Area,378000.0
+2025-03-23,NLP Engineer,Mid,Seattle,296000.0
+2021-01-10,Data Scientist,Entry,New York,176000.0
+2023-03-06,NLP Engineer,Senior,Seattle,430000.0
+2024-04-19,AI Product Manager,Mid,Seattle,296000.0
+2023-08-12,Machine Learning Engineer,Entry,San Francisco Bay Area,200000.0
+2025-01-29,Deep Learning Engineer,Senior,Seattle,467000.0
+2023-10-04,AI Research Scientist,Mid,London,337000.0
+2022-05-22,AI Product Manager,Senior,New York,407000.0
+2023-06-06,Machine Learning Engineer,Mid,Seattle,278000.0
+2025-01-25,Computer Vision Engineer,Senior,Toronto,332000.0
+2023-08-07,Deep Learning Engineer,Senior,Remote,354000.0
+2021-12-25,Data Scientist,Senior,Remote,245000.0
+2025-08-14,Machine Learning Engineer,Entry,Seattle,231000.0
+2020-03-18,Deep Learning Engineer,Senior,Toronto,242000.0
+2020-05-11,Computer Vision Engineer,Senior,San Francisco Bay Area,442000.0
+2021-08-23,Data Scientist,Senior,San Francisco Bay Area,389000.0
+2024-11-07,Deep Learning Engineer,Mid,Seattle,295000.0
+2022-12-01,Data Scientist,Senior,Remote,280000.0
+2025-11-06,Computer Vision Engineer,Senior,Seattle,485000.0
+2025-02-06,Machine Learning Engineer,Entry,San Francisco Bay Area,241000.0
+2023-08-11,AI Product Manager,Mid,San Francisco Bay Area,377000.0
+2021-09-07,Data Scientist,Senior,Remote,259000.0
+2025-03-03,Data Scientist,Entry,Austin,185000.0
+2022-11-12,Machine Learning Engineer,Executive,Seattle,612000.0
+2021-07-28,Machine Learning Engineer,Senior,London,383000.0
+2025-12-30,AI Research Scientist,Senior,London,716000.0
+2022-09-19,Data Scientist,Mid,Austin,226000.0
+2023-06-02,AI Product Manager,Mid,Seattle,293000.0
+2021-05-17,Machine Learning Engineer,Executive,Remote,381000.0
+2025-06-20,Data Scientist,Mid,Seattle,333000.0
+2022-03-31,Data Scientist,Senior,Austin,289000.0
+2025-11-21,Machine Learning Engineer,Mid,San Francisco Bay Area,316000.0
+2025-05-24,Machine Learning Engineer,Entry,New York,196000.0
+2020-07-16,Data Scientist,Entry,New York,163000.0
+2024-07-27,AI Research Scientist,Mid,London,293000.0
+2023-04-17,Data Scientist,Executive,San Francisco Bay Area,688000.0
+2024-01-11,AI Research Scientist,Mid,Remote,248000.0
+2024-07-04,Deep Learning Engineer,Mid,Seattle,330000.0
+2024-08-19,Machine Learning Engineer,Mid,Austin,227000.0
+2023-08-05,AI Research Scientist,Mid,Remote,270000.0
+2025-07-28,Generative AI Developer,Mid,London,399000.0
+2021-04-22,AI Research Scientist,Senior,Toronto,313000.0
+2023-06-08,Computer Vision Engineer,Mid,Austin,246000.0
+2022-07-11,Data Scientist,Mid,New York,249000.0
+2021-02-23,NLP Engineer,Entry,Remote,104000.0
+2023-01-25,NLP Engineer,Executive,Seattle,647000.0
+2022-08-08,AI Research Scientist,Mid,London,290000.0
+2023-07-01,Agentic AI Architect,Entry,Toronto,181000.0
+2025-01-31,Machine Learning Engineer,Senior,New York,449000.0
+2021-05-31,Machine Learning Engineer,Mid,Seattle,217000.0
+2024-07-16,NLP Engineer,Mid,New York,303000.0
+2025-02-08,NLP Engineer,Mid,Remote,205000.0
+2023-02-15,Machine Learning Engineer,Senior,Remote,296000.0
+2025-04-16,Data Scientist,Entry,London,197000.0
+2022-03-25,Machine Learning Engineer,Senior,Austin,316000.0
+2025-03-15,Data Scientist,Senior,Remote,350000.0
+2025-08-24,NLP Engineer,Mid,San Francisco Bay Area,399000.0
+2025-09-25,AI Research Scientist,Mid,Seattle,492000.0
+2020-05-09,Data Scientist,Mid,Toronto,182000.0
+2020-04-04,Data Scientist,Senior,Remote,246000.0
+2025-05-09,Machine Learning Engineer,Mid,Remote,262000.0
+2022-03-04,Data Scientist,Mid,New York,261000.0
+2025-01-08,Deep Learning Engineer,Mid,San Francisco Bay Area,342000.0
+2025-10-17,Agentic AI Architect,Executive,New York,1338000.0
+2024-08-10,AI Product Manager,Mid,Seattle,229000.0
+2020-01-11,Machine Learning Engineer,Executive,Seattle,517000.0
+2025-02-08,AI Product Manager,Mid,Remote,236000.0
+2021-12-12,NLP Engineer,Entry,San Francisco Bay Area,206000.0
+2025-09-01,NLP Engineer,Mid,Remote,282000.0
+2022-03-25,AI Research Scientist,Mid,New York,328000.0
+2020-12-11,Data Scientist,Mid,London,188000.0
+2020-12-28,Data Scientist,Entry,San Francisco Bay Area,167000.0
+2025-12-28,Machine Learning Engineer,Executive,Seattle,860000.0
+2022-09-11,Machine Learning Engineer,Senior,San Francisco Bay Area,512000.0
+2024-06-27,Machine Learning Engineer,Senior,Emerging Hub,330000.0
+2022-04-07,AI Research Scientist,Entry,Remote,155000.0
+2020-12-21,Computer Vision Engineer,Entry,New York,166000.0
+2023-09-09,AI Research Scientist,Entry,Seattle,245000.0
+2025-02-06,Machine Learning Engineer,Senior,Remote,311000.0
+2020-05-06,Generative AI Developer,Executive,Seattle,782000.0
+2021-08-26,Generative AI Developer,Mid,San Francisco Bay Area,389000.0
+2025-04-12,NLP Engineer,Entry,London,183000.0
+2022-10-10,Agentic AI Architect,Mid,Remote,232000.0
+2020-02-20,AI Research Scientist,Mid,San Francisco Bay Area,288000.0
+2023-12-01,Generative AI Developer,Mid,Seattle,405000.0
+2024-11-27,Machine Learning Engineer,Senior,Remote,309000.0
+2024-06-24,Data Scientist,Senior,San Francisco Bay Area,410000.0
+2024-07-03,Machine Learning Engineer,Entry,San Francisco Bay Area,252000.0
+2023-04-20,Machine Learning Engineer,Entry,London,163000.0
+2025-01-28,Machine Learning Engineer,Executive,Remote,507000.0
+2021-07-20,Deep Learning Engineer,Mid,New York,248000.0
+2022-07-24,NLP Engineer,Entry,Emerging Hub,114000.0
+2025-04-18,Deep Learning Engineer,Entry,Austin,189000.0
+2023-08-25,Machine Learning Engineer,Entry,San Francisco Bay Area,180000.0
+2020-07-20,NLP Engineer,Mid,Emerging Hub,139000.0
+2020-04-26,Deep Learning Engineer,Senior,New York,280000.0
+2022-07-25,Data Scientist,Mid,Seattle,277000.0
+2021-07-28,Computer Vision Engineer,Mid,London,230000.0
+2021-06-20,Data Scientist,Senior,Seattle,323000.0
+2024-06-13,Data Scientist,Mid,San Francisco Bay Area,327000.0
+2025-10-23,AI Ethicist,Senior,San Francisco Bay Area,613000.0
+2021-01-20,Data Scientist,Senior,New York,343000.0
+2021-04-19,AI Research Scientist,Entry,Remote,154000.0
+2021-02-21,AI Product Manager,Senior,London,237000.0
+2022-07-27,Computer Vision Engineer,Mid,Emerging Hub,172000.0
+2022-08-12,Machine Learning Engineer,Executive,Seattle,647000.0
+2022-05-25,Machine Learning Engineer,Mid,Seattle,246000.0
+2022-02-01,Machine Learning Engineer,Executive,San Francisco Bay Area,730000.0
+2023-04-17,Deep Learning Engineer,Senior,San Francisco Bay Area,541000.0
+2023-04-20,Data Scientist,Mid,Seattle,285000.0
+2021-10-25,Machine Learning Engineer,Mid,Remote,189000.0
+2020-01-25,Generative AI Developer,Executive,Remote,392000.0
+2025-06-13,AI Research Scientist,Senior,Emerging Hub,420000.0
+2023-04-18,Machine Learning Engineer,Entry,Seattle,191000.0
+2021-12-10,AI Research Scientist,Senior,Remote,308000.0
+2025-02-22,Computer Vision Engineer,Mid,Seattle,258000.0
+2023-03-30,Machine Learning Engineer,Entry,San Francisco Bay Area,218000.0
+2020-10-11,Data Scientist,Mid,Remote,163000.0
+2020-03-03,NLP Engineer,Mid,Austin,196000.0
+2022-09-29,AI Research Scientist,Senior,San Francisco Bay Area,636000.0
+2021-10-23,AI Research Scientist,Mid,New York,291000.0
+2024-02-01,Data Scientist,Senior,Seattle,517000.0
+2022-08-24,Machine Learning Engineer,Entry,Toronto,155000.0
+2022-04-28,Machine Learning Engineer,Mid,New York,245000.0
+2023-01-12,Data Scientist,Mid,Emerging Hub,160000.0
+2021-11-19,Machine Learning Engineer,Mid,San Francisco Bay Area,236000.0
+2020-05-27,Machine Learning Engineer,Entry,New York,180000.0
+2020-12-07,AI Product Manager,Entry,New York,139000.0
+2022-12-22,Agentic AI Architect,Mid,London,314000.0
+2024-09-20,NLP Engineer,Mid,Seattle,285000.0
+2023-10-15,AI Product Manager,Mid,Toronto,185000.0
+2020-11-22,Machine Learning Engineer,Mid,Remote,125000.0
+2024-11-27,Generative AI Developer,Senior,Remote,409000.0
+2024-10-25,Machine Learning Engineer,Executive,Remote,447000.0
+2022-09-16,Generative AI Developer,Mid,Remote,226000.0
+2022-08-09,Agentic AI Architect,Mid,London,347000.0
+2021-12-23,Computer Vision Engineer,Entry,Remote,119000.0
+2025-09-10,Agentic AI Architect,Executive,Seattle,1297000.0
+2021-03-04,Deep Learning Engineer,Entry,New York,150000.0
+2024-02-09,Data Scientist,Mid,Seattle,255000.0
+2020-10-12,Data Scientist,Mid,New York,202000.0
+2025-08-27,Deep Learning Engineer,Mid,Seattle,323000.0
+2022-02-07,Machine Learning Engineer,Entry,Emerging Hub,140000.0
+2023-10-26,Deep Learning Engineer,Senior,Seattle,375000.0
+2020-07-12,Agentic AI Architect,Entry,San Francisco Bay Area,231000.0
+2022-09-14,Machine Learning Engineer,Senior,London,330000.0
+2023-02-10,NLP Engineer,Entry,San Francisco Bay Area,200000.0
+2025-12-01,AI Ethicist,Entry,San Francisco Bay Area,224000.0
+2024-08-28,Generative AI Developer,Executive,Seattle,1067000.0
+2022-08-04,Generative AI Developer,Entry,New York,238000.0
+2022-04-10,AI Research Scientist,Senior,New York,572000.0
+2025-04-04,Agentic AI Architect,Mid,Remote,279000.0
+2020-02-24,NLP Engineer,Entry,Toronto,92000.0
+2022-03-10,Machine Learning Engineer,Executive,New York,697000.0
+2022-02-16,AI Research Scientist,Mid,Seattle,264000.0
+2024-01-21,Computer Vision Engineer,Senior,Seattle,375000.0
+2025-03-16,Machine Learning Engineer,Entry,Remote,137000.0
+2025-11-04,Deep Learning Engineer,Senior,San Francisco Bay Area,507000.0
+2020-02-24,Deep Learning Engineer,Entry,San Francisco Bay Area,186000.0
+2024-12-28,Machine Learning Engineer,Mid,Remote,202000.0
+2023-04-16,Deep Learning Engineer,Senior,New York,483000.0
+2022-04-12,NLP Engineer,Executive,San Francisco Bay Area,633000.0
+2020-11-08,AI Research Scientist,Executive,Seattle,756000.0
+2025-02-01,Machine Learning Engineer,Senior,Remote,343000.0
+2025-06-30,Machine Learning Engineer,Senior,Remote,360000.0
+2025-06-29,Data Scientist,Entry,Toronto,160000.0
+2024-11-25,AI Ethicist,Mid,New York,295000.0
+2020-11-23,Machine Learning Engineer,Mid,London,190000.0
+2023-07-11,Deep Learning Engineer,Mid,Emerging Hub,141000.0
+2025-11-13,Machine Learning Engineer,Mid,Emerging Hub,197000.0
+2023-01-16,Data Scientist,Mid,Seattle,256000.0
+2023-08-04,AI Product Manager,Entry,Remote,141000.0
+2021-03-27,Computer Vision Engineer,Senior,San Francisco Bay Area,391000.0
+2024-03-03,Machine Learning Engineer,Entry,Seattle,238000.0
+2020-06-13,Data Scientist,Mid,Austin,176000.0
+2020-06-30,Machine Learning Engineer,Mid,New York,206000.0
+2022-06-28,AI Research Scientist,Senior,Remote,349000.0
+2022-04-02,Deep Learning Engineer,Senior,San Francisco Bay Area,453000.0
+2022-08-01,Machine Learning Engineer,Senior,London,294000.0
+2025-06-24,Data Scientist,Entry,Remote,142000.0
+2025-08-16,Data Scientist,Mid,Remote,202000.0
+2020-11-25,AI Ethicist,Entry,San Francisco Bay Area,179000.0
+2022-02-13,Agentic AI Architect,Mid,New York,340000.0
+2020-05-26,Machine Learning Engineer,Mid,Austin,175000.0
+2022-07-03,NLP Engineer,Entry,San Francisco Bay Area,152000.0
+2024-04-20,Data Scientist,Mid,Emerging Hub,149000.0
+2023-08-01,Data Scientist,Executive,Remote,453000.0
+2020-03-22,NLP Engineer,Executive,San Francisco Bay Area,543000.0
+2021-05-28,AI Ethicist,Mid,San Francisco Bay Area,250000.0
+2025-04-04,Generative AI Developer,Entry,San Francisco Bay Area,299000.0
+2025-04-23,Deep Learning Engineer,Entry,Remote,176000.0
+2022-01-15,Data Scientist,Mid,San Francisco Bay Area,209000.0
+2023-11-10,NLP Engineer,Executive,New York,731000.0
+2021-12-07,Data Scientist,Entry,New York,190000.0
+2021-04-15,Deep Learning Engineer,Senior,London,340000.0
+2021-01-30,Data Scientist,Entry,San Francisco Bay Area,188000.0
+2024-04-04,Deep Learning Engineer,Executive,Seattle,804000.0
+2022-03-15,Machine Learning Engineer,Mid,Remote,157000.0
+2022-07-22,Machine Learning Engineer,Senior,Remote,240000.0
+2023-07-03,AI Ethicist,Mid,Remote,150000.0
+2024-10-23,Machine Learning Engineer,Senior,San Francisco Bay Area,492000.0
+2022-06-23,AI Research Scientist,Entry,Seattle,219000.0
+2022-12-12,Machine Learning Engineer,Entry,Austin,170000.0
+2025-03-05,Machine Learning Engineer,Executive,Seattle,764000.0
+2024-03-03,Machine Learning Engineer,Executive,Remote,438000.0
+2023-10-19,Machine Learning Engineer,Senior,Austin,315000.0
+2023-07-27,AI Product Manager,Senior,San Francisco Bay Area,566000.0
+2021-08-15,Data Scientist,Senior,Remote,250000.0
+2025-10-07,Generative AI Developer,Entry,Emerging Hub,170000.0
+2020-05-07,Deep Learning Engineer,Mid,San Francisco Bay Area,234000.0
+2022-01-05,Data Scientist,Mid,London,258000.0
+2021-06-04,Deep Learning Engineer,Senior,Seattle,356000.0
+2020-08-24,AI Research Scientist,Mid,New York,308000.0
+2023-07-28,NLP Engineer,Entry,San Francisco Bay Area,237000.0
+2024-11-16,Data Scientist,Mid,London,220000.0
+2023-07-25,Data Scientist,Senior,Emerging Hub,245000.0
+2025-08-13,AI Product Manager,Mid,London,313000.0
+2021-03-17,Generative AI Developer,Entry,San Francisco Bay Area,214000.0
+2025-09-07,AI Product Manager,Entry,Austin,195000.0
+2022-03-15,Data Scientist,Mid,Seattle,231000.0
+2020-03-15,NLP Engineer,Mid,Remote,137000.0
+2025-12-15,AI Research Scientist,Senior,New York,643000.0
+2025-09-20,AI Research Scientist,Senior,San Francisco Bay Area,759000.0
+2023-10-11,Machine Learning Engineer,Senior,San Francisco Bay Area,482000.0
+2020-02-10,Deep Learning Engineer,Mid,Remote,143000.0
+2025-09-12,Machine Learning Engineer,Senior,Seattle,660000.0
+2024-08-27,Data Scientist,Mid,Remote,239000.0
+2023-11-02,AI Product Manager,Mid,Seattle,233000.0
+2021-08-10,Machine Learning Engineer,Senior,Seattle,359000.0
+2024-06-10,Machine Learning Engineer,Entry,New York,270000.0
+2020-12-07,Machine Learning Engineer,Entry,Remote,102000.0
+2025-09-05,Generative AI Developer,Senior,Remote,549000.0
+2021-10-07,AI Research Scientist,Mid,Seattle,301000.0
+2021-12-31,Data Scientist,Senior,New York,376000.0
+2020-06-16,NLP Engineer,Entry,San Francisco Bay Area,181000.0
+2021-09-01,AI Product Manager,Senior,London,324000.0
+2024-11-07,Data Scientist,Mid,New York,322000.0
+2025-08-02,Computer Vision Engineer,Entry,Remote,181000.0
+2021-03-30,NLP Engineer,Senior,Remote,261000.0
+2024-09-04,Deep Learning Engineer,Mid,New York,307000.0
+2021-12-02,Machine Learning Engineer,Mid,New York,290000.0
+2024-05-18,AI Product Manager,Entry,Remote,153000.0
+2020-05-09,AI Research Scientist,Entry,Remote,125000.0
+2025-01-19,Data Scientist,Mid,San Francisco Bay Area,404000.0
+2023-10-18,Data Scientist,Entry,Seattle,215000.0
+2021-11-23,Machine Learning Engineer,Executive,New York,596000.0
+2023-10-26,Machine Learning Engineer,Entry,Seattle,165000.0
+2022-03-04,NLP Engineer,Mid,San Francisco Bay Area,232000.0
+2020-01-29,Machine Learning Engineer,Entry,San Francisco Bay Area,191000.0
+2020-05-28,Data Scientist,Mid,Austin,206000.0
+2023-08-12,AI Research Scientist,Executive,Seattle,913000.0
+2025-08-20,Machine Learning Engineer,Entry,San Francisco Bay Area,207000.0
+2023-02-10,Agentic AI Architect,Executive,Seattle,781000.0
+2020-07-05,Machine Learning Engineer,Mid,Remote,124000.0
+2023-06-04,Data Scientist,Senior,Remote,244000.0
+2023-08-26,Data Scientist,Mid,New York,341000.0
+2020-04-07,Machine Learning Engineer,Senior,New York,416000.0
+2020-02-24,Machine Learning Engineer,Mid,Emerging Hub,114000.0
+2022-01-27,Computer Vision Engineer,Mid,Seattle,246000.0
+2021-02-09,Generative AI Developer,Entry,Seattle,188000.0
+2025-10-17,Machine Learning Engineer,Entry,Seattle,235000.0
+2023-08-05,Deep Learning Engineer,Executive,San Francisco Bay Area,875000.0
+2024-11-20,Computer Vision Engineer,Mid,New York,342000.0
+2022-01-20,AI Product Manager,Mid,Remote,178000.0
+2024-10-28,Data Scientist,Senior,Austin,376000.0
+2020-12-30,Data Scientist,Mid,New York,257000.0
+2025-07-19,Data Scientist,Executive,Remote,574000.0
+2021-04-26,Computer Vision Engineer,Senior,San Francisco Bay Area,406000.0
+2020-06-02,NLP Engineer,Mid,Seattle,216000.0
+2024-03-04,Machine Learning Engineer,Senior,London,409000.0
+2025-10-21,Data Scientist,Entry,Austin,193000.0
+2022-11-06,AI Ethicist,Mid,San Francisco Bay Area,266000.0
+2024-07-22,NLP Engineer,Mid,New York,277000.0
+2023-05-25,Agentic AI Architect,Mid,Austin,257000.0
+2020-03-01,NLP Engineer,Senior,Austin,245000.0
+2022-07-27,Data Scientist,Executive,Austin,503000.0
+2024-06-27,Deep Learning Engineer,Mid,Seattle,287000.0
+2025-09-20,Deep Learning Engineer,Mid,San Francisco Bay Area,328000.0
+2020-01-25,Machine Learning Engineer,Executive,New York,493000.0
+2022-11-28,AI Research Scientist,Mid,San Francisco Bay Area,375000.0
+2020-05-10,Computer Vision Engineer,Mid,Remote,166000.0
+2023-06-06,Machine Learning Engineer,Mid,New York,275000.0
+2020-04-17,NLP Engineer,Executive,Seattle,535000.0
+2020-06-20,Deep Learning Engineer,Mid,Remote,133000.0
+2023-12-29,Generative AI Developer,Senior,New York,571000.0
+2020-04-11,Machine Learning Engineer,Senior,Seattle,381000.0
+2024-06-24,Data Scientist,Mid,Remote,220000.0
+2022-11-06,Deep Learning Engineer,Mid,Remote,193000.0
+2020-11-25,Data Scientist,Senior,Austin,311000.0
+2024-02-29,Computer Vision Engineer,Mid,San Francisco Bay Area,322000.0
+2020-01-12,NLP Engineer,Senior,London,300000.0
+2023-09-03,Machine Learning Engineer,Executive,Remote,479000.0
+2020-08-03,AI Research Scientist,Senior,San Francisco Bay Area,462000.0
+2020-12-04,AI Research Scientist,Senior,Seattle,467000.0
+2024-12-04,Data Scientist,Senior,Remote,330000.0
+2024-10-16,Generative AI Developer,Senior,San Francisco Bay Area,707000.0
+2024-02-17,NLP Engineer,Mid,Remote,195000.0
+2021-12-10,Computer Vision Engineer,Entry,New York,216000.0
+2023-05-08,Computer Vision Engineer,Mid,New York,242000.0
+2023-01-17,AI Research Scientist,Senior,San Francisco Bay Area,626000.0
+2023-07-15,AI Ethicist,Mid,Remote,184000.0
+2021-05-03,Computer Vision Engineer,Senior,New York,368000.0
+2024-04-10,Computer Vision Engineer,Mid,London,234000.0
+2020-02-16,AI Product Manager,Senior,Austin,296000.0
+2022-02-16,Data Scientist,Entry,Toronto,139000.0
+2022-11-05,NLP Engineer,Senior,Emerging Hub,269000.0
+2021-12-11,Machine Learning Engineer,Mid,London,216000.0
+2021-02-04,Data Scientist,Mid,New York,222000.0
+2024-12-22,Data Scientist,Mid,Emerging Hub,184000.0
+2020-09-06,Agentic AI Architect,Senior,Austin,380000.0
+2021-01-25,AI Product Manager,Mid,Seattle,187000.0
+2020-11-30,Computer Vision Engineer,Mid,San Francisco Bay Area,262000.0
+2021-09-20,Computer Vision Engineer,Executive,Remote,510000.0
+2020-05-16,Deep Learning Engineer,Senior,New York,358000.0
+2024-03-01,Generative AI Developer,Executive,Austin,736000.0
+2022-04-06,AI Research Scientist,Mid,New York,321000.0
+2021-12-27,Data Scientist,Mid,San Francisco Bay Area,280000.0
+2024-02-09,Machine Learning Engineer,Senior,Austin,355000.0
+2022-09-16,NLP Engineer,Mid,San Francisco Bay Area,302000.0
+2022-07-23,Computer Vision Engineer,Senior,New York,396000.0
+2021-02-05,Data Scientist,Mid,London,236000.0
+2024-01-06,Machine Learning Engineer,Mid,New York,340000.0
+2021-09-06,AI Product Manager,Entry,Toronto,122000.0
+2023-07-20,Machine Learning Engineer,Mid,Remote,183000.0
+2023-03-28,Computer Vision Engineer,Entry,Remote,128000.0
+2023-01-26,Agentic AI Architect,Entry,San Francisco Bay Area,263000.0
+2020-05-10,Data Scientist,Executive,San Francisco Bay Area,526000.0
+2023-04-09,Machine Learning Engineer,Mid,London,211000.0
+2020-07-01,Computer Vision Engineer,Senior,Remote,261000.0
+2020-12-29,NLP Engineer,Senior,Remote,265000.0
+2020-02-08,AI Research Scientist,Mid,Remote,205000.0
+2023-10-04,Generative AI Developer,Entry,Seattle,260000.0
+2022-07-09,Machine Learning Engineer,Senior,New York,486000.0
+2020-01-16,AI Research Scientist,Senior,New York,431000.0
+2021-05-07,Computer Vision Engineer,Senior,San Francisco Bay Area,428000.0
+2023-12-20,AI Product Manager,Senior,San Francisco Bay Area,417000.0
+2023-02-05,Machine Learning Engineer,Executive,Remote,436000.0
+2020-11-06,NLP Engineer,Mid,Seattle,222000.0
+2022-01-08,Deep Learning Engineer,Mid,Seattle,245000.0
+2021-06-29,Data Scientist,Senior,San Francisco Bay Area,346000.0
+2020-09-07,Machine Learning Engineer,Entry,Remote,114000.0
+2022-01-28,AI Product Manager,Senior,London,372000.0
+2024-12-09,Machine Learning Engineer,Entry,Austin,164000.0
+2023-07-21,Data Scientist,Mid,Remote,164000.0
+2024-06-19,Data Scientist,Senior,Seattle,432000.0
+2025-03-29,AI Product Manager,Mid,Austin,264000.0
+2022-03-24,Computer Vision Engineer,Mid,San Francisco Bay Area,251000.0
+2020-01-29,NLP Engineer,Mid,San Francisco Bay Area,222000.0
+2022-08-15,Data Scientist,Senior,Remote,243000.0
+2025-07-25,Deep Learning Engineer,Mid,Remote,262000.0
+2021-04-21,Deep Learning Engineer,Senior,New York,368000.0
+2020-11-13,AI Product Manager,Entry,New York,181000.0
+2020-09-01,AI Ethicist,Senior,London,318000.0
+2022-01-17,Machine Learning Engineer,Senior,San Francisco Bay Area,411000.0
+2021-11-27,Computer Vision Engineer,Entry,Seattle,172000.0
+2020-09-28,Machine Learning Engineer,Mid,Seattle,207000.0
+2024-11-06,AI Research Scientist,Entry,Seattle,272000.0
+2023-06-16,Data Scientist,Senior,Remote,260000.0
+2020-09-22,Data Scientist,Mid,Seattle,199000.0
+2022-07-09,Data Scientist,Senior,San Francisco Bay Area,529000.0
+2020-12-05,Deep Learning Engineer,Entry,London,144000.0
+2021-01-23,Data Scientist,Mid,Remote,176000.0
+2025-08-12,Computer Vision Engineer,Entry,Seattle,214000.0
+2023-03-11,Data Scientist,Mid,San Francisco Bay Area,254000.0
+2021-01-10,Machine Learning Engineer,Mid,New York,207000.0
+2025-07-26,NLP Engineer,Senior,Toronto,357000.0
+2020-05-25,Data Scientist,Senior,London,296000.0
+2025-06-04,Data Scientist,Mid,Remote,211000.0
+2020-10-19,Computer Vision Engineer,Executive,Emerging Hub,311000.0
+2021-03-07,Data Scientist,Senior,Remote,244000.0
+2021-12-05,Machine Learning Engineer,Executive,Austin,499000.0
+2025-06-21,Data Scientist,Mid,New York,344000.0
+2021-02-02,Generative AI Developer,Mid,San Francisco Bay Area,369000.0
+2022-08-21,Deep Learning Engineer,Entry,Emerging Hub,107000.0
+2025-08-03,Computer Vision Engineer,Senior,New York,576000.0
+2025-01-02,Deep Learning Engineer,Entry,San Francisco Bay Area,238000.0
+2025-10-09,Machine Learning Engineer,Mid,Austin,226000.0
+2022-07-27,Data Scientist,Mid,Seattle,306000.0
+2021-12-10,NLP Engineer,Mid,London,266000.0
+2022-03-17,Machine Learning Engineer,Senior,London,362000.0
+2024-01-03,Data Scientist,Entry,New York,207000.0
+2023-08-18,Data Scientist,Mid,Remote,181000.0
+2020-01-11,Data Scientist,Senior,Seattle,317000.0
+2022-12-21,Agentic AI Architect,Executive,New York,970000.0
+2025-02-11,Machine Learning Engineer,Senior,London,425000.0
+2022-02-10,AI Research Scientist,Executive,Austin,763000.0
+2024-05-13,Machine Learning Engineer,Senior,Remote,310000.0
+2024-05-26,Agentic AI Architect,Mid,New York,368000.0
+2023-08-26,Machine Learning Engineer,Entry,Austin,150000.0
+2022-06-03,Data Scientist,Senior,San Francisco Bay Area,396000.0
+2023-10-21,Computer Vision Engineer,Senior,Remote,311000.0
+2020-08-13,Computer Vision Engineer,Senior,New York,305000.0
+2022-04-04,Data Scientist,Mid,Toronto,170000.0
+2022-07-25,Data Scientist,Mid,San Francisco Bay Area,312000.0
+2025-03-26,Data Scientist,Mid,Seattle,286000.0
+2024-12-01,Data Scientist,Mid,New York,336000.0
+2020-02-23,Machine Learning Engineer,Entry,Remote,82000.0
+2021-12-27,AI Research Scientist,Senior,London,501000.0
+2024-03-24,Data Scientist,Entry,Remote,122000.0
+2022-11-09,Data Scientist,Entry,New York,172000.0
+2025-03-28,Deep Learning Engineer,Mid,New York,337000.0
+2024-11-11,Generative AI Developer,Senior,San Francisco Bay Area,686000.0
+2024-05-15,Deep Learning Engineer,Mid,Remote,215000.0
+2025-03-29,Machine Learning Engineer,Mid,Seattle,277000.0
+2022-04-29,Machine Learning Engineer,Mid,Remote,163000.0
+2025-10-10,Generative AI Developer,Mid,Remote,268000.0
+2020-01-03,Data Scientist,Executive,Remote,315000.0
+2020-06-08,Machine Learning Engineer,Executive,London,502000.0
+2022-02-19,Deep Learning Engineer,Mid,Austin,218000.0
+2022-06-11,Deep Learning Engineer,Mid,Remote,164000.0
+2025-07-23,Deep Learning Engineer,Senior,San Francisco Bay Area,630000.0
+2021-08-02,Data Scientist,Entry,Austin,126000.0
+2025-04-17,Machine Learning Engineer,Mid,San Francisco Bay Area,392000.0
+2023-10-12,Generative AI Developer,Mid,New York,388000.0
+2023-07-14,Data Scientist,Executive,San Francisco Bay Area,653000.0
+2024-06-28,Computer Vision Engineer,Entry,San Francisco Bay Area,276000.0
+2022-08-09,Computer Vision Engineer,Mid,New York,247000.0
+2022-09-14,Deep Learning Engineer,Senior,New York,460000.0
+2023-05-03,Data Scientist,Mid,Austin,222000.0
+2022-07-09,Data Scientist,Entry,San Francisco Bay Area,203000.0
+2023-09-17,Deep Learning Engineer,Executive,London,664000.0
+2020-06-18,AI Product Manager,Mid,San Francisco Bay Area,253000.0
+2021-06-04,Generative AI Developer,Senior,London,403000.0
+2024-01-26,Machine Learning Engineer,Mid,Austin,243000.0
+2020-02-09,Machine Learning Engineer,Mid,London,193000.0
+2024-04-09,Generative AI Developer,Mid,Toronto,285000.0
+2023-11-19,Computer Vision Engineer,Entry,Seattle,199000.0
+2022-08-12,AI Product Manager,Entry,Remote,125000.0
+2022-09-10,Machine Learning Engineer,Senior,New York,496000.0
+2022-09-01,Deep Learning Engineer,Mid,New York,252000.0
+2020-02-07,Computer Vision Engineer,Entry,Austin,137000.0
+2023-06-28,Computer Vision Engineer,Mid,San Francisco Bay Area,276000.0
+2023-04-14,Data Scientist,Senior,Austin,312000.0
+2024-06-13,Machine Learning Engineer,Entry,Austin,235000.0
+2022-07-02,Deep Learning Engineer,Mid,Seattle,270000.0
+2021-03-29,Data Scientist,Entry,San Francisco Bay Area,186000.0
+2020-02-06,AI Research Scientist,Entry,San Francisco Bay Area,224000.0
+2024-09-07,Generative AI Developer,Entry,Remote,216000.0
+2022-03-06,Data Scientist,Senior,Austin,327000.0
+2022-08-30,AI Product Manager,Entry,San Francisco Bay Area,213000.0
+2021-08-15,Machine Learning Engineer,Entry,New York,153000.0
+2023-02-11,Computer Vision Engineer,Mid,London,256000.0
+2023-08-17,Agentic AI Architect,Senior,Remote,370000.0
+2020-11-13,Machine Learning Engineer,Mid,San Francisco Bay Area,257000.0
+2025-12-02,Machine Learning Engineer,Mid,Seattle,281000.0
+2023-09-08,Data Scientist,Entry,Remote,142000.0
+2024-05-10,Machine Learning Engineer,Mid,San Francisco Bay Area,251000.0
+2025-03-04,Computer Vision Engineer,Mid,Seattle,306000.0
+2025-09-18,AI Ethicist,Mid,Emerging Hub,165000.0
+2025-06-19,Data Scientist,Mid,Austin,273000.0
+2024-11-07,Data Scientist,Mid,Seattle,309000.0
+2023-08-05,Data Scientist,Entry,San Francisco Bay Area,196000.0
+2023-07-09,Computer Vision Engineer,Mid,San Francisco Bay Area,341000.0
+2020-08-03,Machine Learning Engineer,Entry,Seattle,144000.0
+2025-11-09,Deep Learning Engineer,Senior,Remote,256000.0
+2024-08-31,Deep Learning Engineer,Executive,New York,791000.0
+2020-12-28,Deep Learning Engineer,Executive,Toronto,348000.0
+2024-09-12,Machine Learning Engineer,Senior,Remote,291000.0
+2023-04-08,Computer Vision Engineer,Senior,New York,405000.0
+2020-12-21,Machine Learning Engineer,Senior,San Francisco Bay Area,330000.0
+2020-07-09,Machine Learning Engineer,Mid,London,181000.0
+2021-11-30,AI Product Manager,Senior,Remote,222000.0
+2025-08-16,Computer Vision Engineer,Mid,Remote,220000.0
+2025-12-20,Machine Learning Engineer,Mid,San Francisco Bay Area,314000.0
+2021-07-10,Machine Learning Engineer,Senior,Austin,299000.0
+2022-04-05,Machine Learning Engineer,Mid,London,245000.0
+2022-11-20,Data Scientist,Mid,Remote,189000.0
+2021-03-01,Machine Learning Engineer,Executive,San Francisco Bay Area,612000.0
+2024-04-23,Machine Learning Engineer,Entry,London,164000.0
+2025-10-30,AI Research Scientist,Mid,Remote,290000.0
+2021-08-11,Computer Vision Engineer,Executive,New York,557000.0
+2025-07-05,Deep Learning Engineer,Senior,New York,517000.0
+2024-03-27,Computer Vision Engineer,Mid,San Francisco Bay Area,262000.0
+2020-10-21,Machine Learning Engineer,Mid,Seattle,243000.0
+2025-06-08,Generative AI Developer,Mid,Seattle,418000.0
+2023-06-01,AI Product Manager,Senior,Remote,359000.0
+2024-03-28,NLP Engineer,Mid,Seattle,332000.0
+2024-08-17,NLP Engineer,Mid,New York,318000.0
+2023-02-10,Generative AI Developer,Entry,Austin,197000.0
+2023-06-10,AI Research Scientist,Entry,San Francisco Bay Area,253000.0
+2025-08-26,Machine Learning Engineer,Executive,New York,892000.0
+2020-12-25,Deep Learning Engineer,Mid,Toronto,163000.0
+2021-11-30,Computer Vision Engineer,Senior,Remote,287000.0
+2021-03-23,Computer Vision Engineer,Entry,Austin,138000.0
+2021-11-05,AI Research Scientist,Senior,Austin,414000.0
+2022-10-04,Machine Learning Engineer,Executive,San Francisco Bay Area,739000.0
+2023-09-11,Data Scientist,Mid,Remote,170000.0
+2021-08-08,AI Ethicist,Entry,San Francisco Bay Area,164000.0
+2023-06-10,Deep Learning Engineer,Mid,Remote,165000.0
+2023-06-01,AI Research Scientist,Senior,Seattle,624000.0
+2022-09-20,Data Scientist,Mid,Remote,157000.0
+2023-12-06,Data Scientist,Senior,Toronto,303000.0
+2021-07-25,AI Product Manager,Senior,Remote,262000.0
+2023-05-30,Deep Learning Engineer,Senior,Seattle,419000.0
+2025-09-15,NLP Engineer,Senior,New York,495000.0
+2022-09-15,AI Research Scientist,Entry,Austin,184000.0
+2020-10-04,Deep Learning Engineer,Mid,Remote,118000.0
+2023-05-04,Machine Learning Engineer,Mid,San Francisco Bay Area,265000.0
+2025-03-02,Computer Vision Engineer,Executive,Emerging Hub,531000.0
+2021-04-28,Data Scientist,Senior,Remote,231000.0
+2023-06-19,Data Scientist,Senior,Seattle,357000.0
+2021-12-31,Deep Learning Engineer,Mid,Remote,148000.0
+2022-11-06,Generative AI Developer,Entry,London,219000.0
+2022-07-06,Machine Learning Engineer,Senior,New York,417000.0
+2022-06-04,NLP Engineer,Mid,Seattle,247000.0
+2020-01-22,Data Scientist,Mid,London,171000.0
+2021-04-18,Data Scientist,Senior,Toronto,233000.0
+2021-12-04,Machine Learning Engineer,Entry,New York,182000.0
+2021-11-17,Data Scientist,Mid,Austin,212000.0
+2020-10-11,AI Research Scientist,Mid,Austin,265000.0
+2021-12-16,Machine Learning Engineer,Entry,Toronto,115000.0
+2022-02-01,AI Research Scientist,Executive,San Francisco Bay Area,986000.0
+2023-06-04,AI Ethicist,Mid,Remote,182000.0
+2022-08-05,Machine Learning Engineer,Entry,New York,185000.0
+2022-10-27,NLP Engineer,Mid,Seattle,286000.0
+2020-01-29,Data Scientist,Senior,Seattle,315000.0
+2022-06-25,Deep Learning Engineer,Mid,New York,205000.0
+2025-10-27,Data Scientist,Mid,Remote,235000.0
+2021-07-23,Machine Learning Engineer,Entry,New York,175000.0
+2025-06-29,Machine Learning Engineer,Entry,Toronto,162000.0
+2023-12-24,Machine Learning Engineer,Mid,San Francisco Bay Area,324000.0
+2022-01-07,Machine Learning Engineer,Senior,New York,421000.0
+2021-05-30,Deep Learning Engineer,Senior,Emerging Hub,190000.0
+2025-06-23,AI Product Manager,Entry,Remote,153000.0
+2020-02-08,NLP Engineer,Mid,Seattle,169000.0
+2022-06-05,Computer Vision Engineer,Executive,London,545000.0
+2023-01-03,Machine Learning Engineer,Mid,Seattle,257000.0
+2024-12-28,Data Scientist,Senior,New York,509000.0
+2024-09-06,Data Scientist,Entry,Remote,129000.0
+2022-08-31,Machine Learning Engineer,Executive,Remote,412000.0
+2024-04-11,AI Research Scientist,Senior,Seattle,434000.0
+2022-09-15,AI Research Scientist,Executive,Remote,594000.0
+2020-01-21,Data Scientist,Senior,London,285000.0
+2022-05-18,Data Scientist,Mid,New York,255000.0
+2020-03-24,NLP Engineer,Executive,London,399000.0
+2024-08-09,NLP Engineer,Mid,Austin,250000.0
+2025-05-30,Data Scientist,Mid,London,326000.0
+2023-11-11,AI Ethicist,Senior,New York,438000.0
+2024-03-10,Generative AI Developer,Senior,London,550000.0
+2021-07-23,Data Scientist,Executive,San Francisco Bay Area,580000.0
+2022-07-22,Data Scientist,Mid,Remote,169000.0
+2025-06-03,AI Research Scientist,Senior,London,487000.0
+2025-01-29,Generative AI Developer,Senior,San Francisco Bay Area,732000.0
+2022-03-03,AI Product Manager,Entry,Remote,121000.0
+2022-03-02,Machine Learning Engineer,Mid,Remote,147000.0
+2024-12-14,Data Scientist,Mid,Remote,190000.0
+2023-07-18,Deep Learning Engineer,Mid,New York,278000.0
+2024-05-26,AI Research Scientist,Executive,San Francisco Bay Area,1122000.0
+2022-12-19,Machine Learning Engineer,Senior,London,418000.0
+2022-09-11,AI Product Manager,Senior,San Francisco Bay Area,429000.0
+2024-08-07,Computer Vision Engineer,Executive,Remote,437000.0
+2021-06-03,AI Product Manager,Mid,San Francisco Bay Area,257000.0
+2021-08-13,AI Product Manager,Senior,Seattle,448000.0
+2022-11-16,Computer Vision Engineer,Mid,New York,223000.0
+2024-09-05,Data Scientist,Senior,New York,432000.0
+2025-07-28,Deep Learning Engineer,Entry,Remote,163000.0
+2020-12-14,Machine Learning Engineer,Executive,New York,576000.0
+2022-08-17,Computer Vision Engineer,Mid,San Francisco Bay Area,260000.0
+2025-05-17,Machine Learning Engineer,Mid,Seattle,326000.0
+2021-11-23,Computer Vision Engineer,Senior,London,365000.0
+2024-04-08,Machine Learning Engineer,Mid,San Francisco Bay Area,310000.0
+2021-01-12,Machine Learning Engineer,Senior,Austin,282000.0
+2021-06-10,Machine Learning Engineer,Mid,London,217000.0
+2023-06-13,Machine Learning Engineer,Senior,Toronto,308000.0
+2025-02-18,Computer Vision Engineer,Mid,Remote,234000.0
+2024-10-29,Computer Vision Engineer,Entry,Remote,178000.0
+2021-06-04,AI Research Scientist,Mid,Remote,187000.0
+2024-08-28,Machine Learning Engineer,Mid,Seattle,265000.0
+2022-10-13,Machine Learning Engineer,Entry,San Francisco Bay Area,207000.0
+2022-10-10,Machine Learning Engineer,Mid,Seattle,230000.0
+2020-04-26,Machine Learning Engineer,Mid,Remote,126000.0
+2023-09-29,AI Product Manager,Entry,Emerging Hub,98000.0
+2021-08-06,Machine Learning Engineer,Mid,Remote,153000.0
+2021-01-29,Data Scientist,Senior,San Francisco Bay Area,381000.0
+2022-12-23,Machine Learning Engineer,Entry,Remote,120000.0
+2020-03-12,Machine Learning Engineer,Mid,New York,246000.0
+2020-09-30,AI Research Scientist,Senior,San Francisco Bay Area,553000.0
+2025-07-06,Deep Learning Engineer,Mid,New York,391000.0
+2023-09-05,Machine Learning Engineer,Senior,San Francisco Bay Area,472000.0
+2020-12-03,Machine Learning Engineer,Mid,London,221000.0
+2023-10-21,Data Scientist,Mid,Seattle,291000.0
+2021-08-29,Machine Learning Engineer,Entry,New York,174000.0
+2020-06-14,Machine Learning Engineer,Senior,Austin,262000.0
+2024-04-16,Generative AI Developer,Senior,Remote,318000.0
+2025-08-20,Deep Learning Engineer,Entry,Austin,198000.0
+2023-08-17,Deep Learning Engineer,Mid,New York,313000.0
+2021-12-29,Data Scientist,Executive,Remote,350000.0
+2025-08-05,Data Scientist,Mid,Remote,216000.0
+2020-04-11,AI Research Scientist,Mid,San Francisco Bay Area,330000.0
+2023-11-16,Computer Vision Engineer,Executive,London,593000.0
+2022-02-17,Computer Vision Engineer,Senior,Seattle,439000.0
+2020-08-01,Machine Learning Engineer,Mid,San Francisco Bay Area,233000.0
+2023-01-16,AI Research Scientist,Senior,Austin,413000.0
+2024-04-25,Data Scientist,Senior,Remote,348000.0
+2024-08-22,AI Product Manager,Mid,San Francisco Bay Area,292000.0
+2021-08-14,Deep Learning Engineer,Mid,Remote,148000.0
+2023-08-26,AI Research Scientist,Mid,Remote,221000.0
+2023-01-14,Machine Learning Engineer,Executive,Remote,396000.0
+2025-11-09,Deep Learning Engineer,Senior,Seattle,528000.0
+2021-12-14,Machine Learning Engineer,Entry,Remote,111000.0
+2022-07-24,Data Scientist,Senior,Seattle,423000.0
+2025-05-05,Machine Learning Engineer,Mid,London,232000.0
+2020-08-29,Computer Vision Engineer,Entry,San Francisco Bay Area,151000.0
+2025-08-05,Machine Learning Engineer,Mid,San Francisco Bay Area,348000.0
+2020-01-02,Data Scientist,Mid,Toronto,180000.0
+2024-11-03,AI Product Manager,Senior,New York,500000.0
+2025-05-03,Machine Learning Engineer,Mid,Seattle,300000.0
+2025-12-03,AI Research Scientist,Senior,San Francisco Bay Area,626000.0
+2022-07-06,Data Scientist,Mid,Austin,192000.0
+2020-03-30,Machine Learning Engineer,Entry,San Francisco Bay Area,162000.0
+2024-09-05,NLP Engineer,Executive,Remote,399000.0
+2025-12-09,Machine Learning Engineer,Mid,San Francisco Bay Area,315000.0
+2020-05-22,AI Research Scientist,Mid,San Francisco Bay Area,279000.0
+2020-04-15,Deep Learning Engineer,Mid,New York,210000.0
+2022-06-05,Deep Learning Engineer,Senior,New York,398000.0
+2021-03-03,Computer Vision Engineer,Mid,New York,218000.0
+2023-08-21,Data Scientist,Entry,Seattle,209000.0
+2025-03-10,Machine Learning Engineer,Entry,Emerging Hub,137000.0
+2025-06-17,Computer Vision Engineer,Mid,Austin,247000.0
+2020-11-12,AI Research Scientist,Senior,San Francisco Bay Area,524000.0
+2025-06-09,AI Product Manager,Mid,New York,339000.0
+2021-09-26,NLP Engineer,Mid,Remote,139000.0
+2025-04-09,AI Product Manager,Entry,Seattle,225000.0
+2025-08-18,AI Research Scientist,Mid,San Francisco Bay Area,492000.0
+2023-12-10,Data Scientist,Executive,Remote,529000.0
+2021-07-06,NLP Engineer,Mid,Austin,197000.0
+2021-12-16,AI Research Scientist,Executive,London,674000.0
+2023-07-11,Machine Learning Engineer,Mid,San Francisco Bay Area,308000.0
+2024-09-09,AI Product Manager,Entry,San Francisco Bay Area,250000.0
+2025-02-26,AI Product Manager,Senior,Austin,397000.0
+2023-01-12,AI Research Scientist,Mid,Seattle,354000.0
+2023-09-03,Machine Learning Engineer,Senior,London,372000.0
+2020-04-20,Data Scientist,Executive,London,408000.0
+2020-09-07,NLP Engineer,Entry,Seattle,156000.0
+2025-08-16,AI Ethicist,Entry,Remote,145000.0
+2021-04-03,Machine Learning Engineer,Senior,Remote,228000.0
+2023-01-12,Machine Learning Engineer,Mid,Toronto,225000.0
+2020-07-26,AI Product Manager,Entry,San Francisco Bay Area,184000.0
+2022-06-18,Data Scientist,Entry,San Francisco Bay Area,164000.0
+2020-01-22,AI Research Scientist,Entry,New York,176000.0
+2021-02-13,Generative AI Developer,Senior,San Francisco Bay Area,483000.0
+2022-06-13,Machine Learning Engineer,Entry,Emerging Hub,102000.0
+2021-05-29,Deep Learning Engineer,Mid,San Francisco Bay Area,258000.0
+2022-03-19,Machine Learning Engineer,Senior,New York,347000.0
+2022-05-23,Data Scientist,Mid,New York,278000.0
+2020-01-14,NLP Engineer,Entry,Austin,120000.0
+2022-08-28,Data Scientist,Senior,San Francisco Bay Area,418000.0
+2025-11-04,Agentic AI Architect,Entry,New York,307000.0
+2024-04-09,Deep Learning Engineer,Senior,Seattle,442000.0
+2023-08-17,Data Scientist,Senior,Remote,238000.0
+2023-06-20,Machine Learning Engineer,Mid,San Francisco Bay Area,294000.0
+2025-12-09,Data Scientist,Mid,Remote,215000.0
+2022-01-19,Data Scientist,Mid,Remote,149000.0
+2021-11-15,Machine Learning Engineer,Mid,Seattle,272000.0
+2025-04-11,Data Scientist,Senior,Remote,355000.0
+2021-11-25,AI Research Scientist,Senior,San Francisco Bay Area,677000.0
+2020-11-02,Computer Vision Engineer,Mid,Emerging Hub,147000.0
+2025-06-12,Deep Learning Engineer,Senior,London,409000.0
+2021-10-23,Computer Vision Engineer,Executive,Seattle,552000.0
+2021-07-02,Machine Learning Engineer,Executive,New York,564000.0
+2020-11-07,Machine Learning Engineer,Mid,San Francisco Bay Area,225000.0
+2022-12-18,Deep Learning Engineer,Mid,Emerging Hub,160000.0
+2024-10-03,AI Research Scientist,Mid,San Francisco Bay Area,362000.0
+2022-01-24,Machine Learning Engineer,Executive,Austin,526000.0
+2020-02-04,NLP Engineer,Entry,New York,153000.0
+2021-03-20,NLP Engineer,Mid,Remote,163000.0
+2025-11-10,AI Research Scientist,Mid,Seattle,384000.0
+2025-06-05,Machine Learning Engineer,Mid,London,285000.0
+2023-05-15,NLP Engineer,Mid,New York,311000.0
+2020-12-18,Deep Learning Engineer,Executive,Toronto,382000.0
+2022-06-21,NLP Engineer,Entry,San Francisco Bay Area,177000.0
+2023-09-17,NLP Engineer,Mid,San Francisco Bay Area,321000.0
+2024-10-14,NLP Engineer,Entry,Seattle,197000.0
+2020-06-07,AI Research Scientist,Entry,Toronto,145000.0
+2025-05-31,Machine Learning Engineer,Mid,San Francisco Bay Area,394000.0
+2022-08-14,Computer Vision Engineer,Mid,London,205000.0
+2025-09-02,Deep Learning Engineer,Mid,Seattle,381000.0
+2021-02-07,Computer Vision Engineer,Mid,Remote,148000.0
+2021-05-30,Machine Learning Engineer,Entry,Remote,100000.0
+2023-10-19,Machine Learning Engineer,Mid,London,260000.0
+2022-08-13,AI Product Manager,Executive,New York,652000.0
+2024-09-08,Computer Vision Engineer,Executive,Seattle,758000.0
+2021-08-30,AI Ethicist,Mid,San Francisco Bay Area,236000.0
+2023-06-27,NLP Engineer,Mid,Seattle,278000.0
+2024-03-15,Deep Learning Engineer,Executive,Austin,474000.0
+2023-12-12,Deep Learning Engineer,Entry,London,181000.0
+2024-12-02,AI Product Manager,Senior,Remote,368000.0
+2020-10-21,Deep Learning Engineer,Executive,New York,469000.0
+2022-01-24,Deep Learning Engineer,Entry,Austin,135000.0
+2023-10-26,Machine Learning Engineer,Entry,New York,185000.0
+2020-07-04,AI Research Scientist,Executive,London,532000.0
+2023-06-23,Computer Vision Engineer,Mid,Seattle,224000.0
+2021-09-28,Data Scientist,Entry,New York,153000.0
+2023-07-15,Machine Learning Engineer,Mid,New York,270000.0
+2021-06-13,Data Scientist,Mid,Toronto,194000.0
+2025-08-30,Machine Learning Engineer,Senior,Remote,292000.0
+2022-03-04,Machine Learning Engineer,Senior,Seattle,404000.0
+2025-11-17,Data Scientist,Executive,San Francisco Bay Area,903000.0
+2021-04-22,AI Ethicist,Mid,New York,275000.0
+2024-06-10,AI Research Scientist,Mid,London,354000.0
+2022-07-28,Machine Learning Engineer,Mid,San Francisco Bay Area,291000.0
+2021-06-09,Machine Learning Engineer,Mid,Remote,169000.0
+2020-01-02,Computer Vision Engineer,Entry,Emerging Hub,83000.0
+2021-01-09,Data Scientist,Executive,Remote,359000.0
+2021-07-06,NLP Engineer,Senior,San Francisco Bay Area,445000.0
+2024-03-05,Deep Learning Engineer,Mid,Remote,158000.0
+2025-01-25,NLP Engineer,Senior,Toronto,334000.0
+2021-01-15,Data Scientist,Mid,New York,200000.0
+2024-07-04,Computer Vision Engineer,Mid,London,265000.0
+2020-01-14,Data Scientist,Senior,Remote,212000.0
+2021-05-18,Generative AI Developer,Mid,New York,324000.0
+2025-07-01,Deep Learning Engineer,Executive,New York,798000.0
+2020-05-09,Data Scientist,Senior,New York,292000.0
+2022-04-17,Data Scientist,Mid,London,187000.0
+2025-08-02,Machine Learning Engineer,Senior,San Francisco Bay Area,544000.0
+2020-01-28,Computer Vision Engineer,Entry,Remote,93000.0
+2025-10-14,Machine Learning Engineer,Mid,Austin,250000.0
+2023-06-06,Deep Learning Engineer,Mid,Austin,242000.0
+2020-09-17,Data Scientist,Mid,San Francisco Bay Area,256000.0
+2025-08-08,Deep Learning Engineer,Senior,Austin,489000.0
+2024-01-12,NLP Engineer,Mid,San Francisco Bay Area,297000.0
+2023-12-18,NLP Engineer,Senior,San Francisco Bay Area,449000.0
+2021-04-04,NLP Engineer,Mid,London,210000.0
+2020-10-27,Machine Learning Engineer,Mid,New York,212000.0
+2021-09-21,Machine Learning Engineer,Senior,London,310000.0
+2020-09-26,Computer Vision Engineer,Mid,San Francisco Bay Area,233000.0
+2025-06-16,Data Scientist,Mid,New York,378000.0
+2024-06-16,Data Scientist,Mid,San Francisco Bay Area,340000.0
+2024-12-06,Machine Learning Engineer,Mid,Emerging Hub,201000.0
+2022-05-11,Data Scientist,Entry,London,184000.0
+2023-07-04,Machine Learning Engineer,Senior,Austin,381000.0
+2025-12-20,AI Product Manager,Mid,Seattle,298000.0
+2024-12-04,Machine Learning Engineer,Mid,San Francisco Bay Area,360000.0
+2024-09-02,Deep Learning Engineer,Executive,Emerging Hub,502000.0
+2021-07-29,Machine Learning Engineer,Mid,Seattle,253000.0
+2025-06-26,Deep Learning Engineer,Senior,New York,494000.0
+2023-07-31,Data Scientist,Entry,Austin,167000.0
+2025-05-10,AI Product Manager,Mid,San Francisco Bay Area,339000.0
+2025-07-13,AI Product Manager,Senior,Remote,307000.0
+2024-07-13,Data Scientist,Mid,London,241000.0
+2024-04-28,AI Ethicist,Senior,Seattle,494000.0
+2025-01-21,Agentic AI Architect,Mid,San Francisco Bay Area,393000.0
+2023-10-22,NLP Engineer,Entry,San Francisco Bay Area,198000.0
+2024-10-08,AI Product Manager,Mid,Remote,219000.0
+2025-04-09,Machine Learning Engineer,Mid,Austin,257000.0
+2021-09-11,Deep Learning Engineer,Senior,Seattle,400000.0
+2023-06-28,Machine Learning Engineer,Mid,San Francisco Bay Area,259000.0
+2022-08-14,Machine Learning Engineer,Executive,Austin,545000.0
+2025-04-23,Agentic AI Architect,Executive,London,835000.0
+2022-08-26,Data Scientist,Mid,New York,233000.0
+2023-08-09,Computer Vision Engineer,Mid,New York,265000.0
+2022-11-09,NLP Engineer,Senior,Seattle,473000.0
+2020-10-08,AI Product Manager,Executive,Austin,432000.0
+2025-12-06,Agentic AI Architect,Mid,Emerging Hub,324000.0
+2022-11-24,Machine Learning Engineer,Mid,San Francisco Bay Area,228000.0
+2020-07-16,Machine Learning Engineer,Mid,London,163000.0
+2022-12-18,Data Scientist,Senior,New York,475000.0
+2023-03-30,Machine Learning Engineer,Mid,New York,316000.0
+2022-10-05,Machine Learning Engineer,Senior,Seattle,376000.0
+2023-05-14,Data Scientist,Entry,Remote,131000.0
+2022-11-01,NLP Engineer,Entry,New York,202000.0
+2021-05-04,Deep Learning Engineer,Mid,London,198000.0
+2020-10-02,Data Scientist,Mid,Seattle,227000.0
+2023-05-24,Deep Learning Engineer,Mid,San Francisco Bay Area,292000.0
+2023-06-28,Machine Learning Engineer,Mid,San Francisco Bay Area,253000.0
+2020-05-05,Machine Learning Engineer,Mid,Toronto,154000.0
+2020-08-04,NLP Engineer,Entry,San Francisco Bay Area,169000.0
+2023-04-23,Deep Learning Engineer,Mid,Austin,219000.0
+2023-05-31,NLP Engineer,Executive,New York,574000.0
+2022-07-07,Machine Learning Engineer,Mid,New York,276000.0
+2023-08-10,AI Product Manager,Mid,New York,282000.0
+2024-07-19,Deep Learning Engineer,Mid,New York,269000.0
+2020-11-03,Deep Learning Engineer,Executive,San Francisco Bay Area,719000.0
+2023-09-21,Deep Learning Engineer,Mid,Seattle,271000.0
+2025-05-23,AI Product Manager,Senior,Austin,389000.0
+2022-06-10,Deep Learning Engineer,Senior,Austin,341000.0
+2021-01-09,Deep Learning Engineer,Senior,Seattle,433000.0
+2025-07-26,Agentic AI Architect,Entry,New York,321000.0
+2023-09-26,NLP Engineer,Senior,San Francisco Bay Area,510000.0
+2020-05-08,Data Scientist,Entry,Seattle,140000.0
+2022-10-11,Computer Vision Engineer,Mid,San Francisco Bay Area,281000.0
+2024-12-04,Data Scientist,Senior,Remote,306000.0
+2023-10-13,Machine Learning Engineer,Mid,Seattle,303000.0
+2021-05-31,Deep Learning Engineer,Senior,Seattle,399000.0
+2024-02-27,AI Ethicist,Entry,Seattle,243000.0
+2020-03-26,AI Ethicist,Senior,San Francisco Bay Area,289000.0
+2023-04-13,Data Scientist,Mid,Austin,204000.0
+2023-02-16,AI Research Scientist,Mid,San Francisco Bay Area,423000.0
+2025-06-16,Machine Learning Engineer,Entry,San Francisco Bay Area,212000.0
+2025-12-01,Agentic AI Architect,Executive,Austin,939000.0
+2020-10-29,Agentic AI Architect,Entry,Seattle,233000.0
+2021-08-10,Deep Learning Engineer,Entry,Toronto,125000.0
+2022-09-13,NLP Engineer,Mid,London,195000.0
+2025-02-06,Computer Vision Engineer,Senior,Seattle,485000.0
+2020-12-10,Deep Learning Engineer,Mid,Austin,210000.0
+2022-03-24,Machine Learning Engineer,Entry,San Francisco Bay Area,222000.0
+2025-06-10,AI Research Scientist,Mid,London,369000.0
+2023-08-03,Computer Vision Engineer,Mid,New York,253000.0
+2025-06-22,Computer Vision Engineer,Mid,Seattle,382000.0
+2024-08-04,Data Scientist,Mid,Austin,261000.0
+2023-08-20,Generative AI Developer,Senior,Remote,346000.0
+2022-12-28,Machine Learning Engineer,Mid,Emerging Hub,164000.0
+2022-10-06,AI Research Scientist,Mid,Austin,280000.0
+2021-12-04,Computer Vision Engineer,Mid,New York,230000.0
+2021-07-28,Computer Vision Engineer,Executive,Seattle,614000.0
+2024-05-27,Deep Learning Engineer,Executive,Seattle,824000.0
+2023-01-17,Data Scientist,Senior,New York,406000.0
+2021-11-18,Machine Learning Engineer,Mid,New York,275000.0
+2021-05-03,Deep Learning Engineer,Entry,Remote,94000.0
+2023-09-09,Deep Learning Engineer,Mid,New York,350000.0
+2021-05-08,Machine Learning Engineer,Mid,New York,236000.0
+2024-07-25,Computer Vision Engineer,Mid,New York,333000.0
+2024-06-25,AI Research Scientist,Senior,Remote,413000.0
+2020-01-19,Deep Learning Engineer,Senior,Austin,245000.0
+2022-09-27,AI Product Manager,Senior,Austin,325000.0
+2022-04-30,Machine Learning Engineer,Mid,Seattle,208000.0
+2023-10-20,Machine Learning Engineer,Senior,Remote,317000.0
+2023-09-16,NLP Engineer,Mid,San Francisco Bay Area,305000.0
+2023-09-29,Deep Learning Engineer,Entry,Remote,131000.0
+2022-04-01,Computer Vision Engineer,Senior,London,369000.0
+2021-03-30,AI Product Manager,Entry,New York,166000.0
+2024-06-12,NLP Engineer,Mid,New York,315000.0
+2021-12-11,Generative AI Developer,Mid,Austin,280000.0
+2025-12-30,AI Research Scientist,Senior,San Francisco Bay Area,687000.0
+2022-07-05,AI Research Scientist,Senior,Remote,321000.0
+2024-02-05,Data Scientist,Mid,New York,244000.0
+2023-12-11,Machine Learning Engineer,Senior,Seattle,454000.0
+2020-10-31,Deep Learning Engineer,Mid,San Francisco Bay Area,250000.0
+2022-01-05,Data Scientist,Mid,New York,216000.0
+2025-05-17,AI Ethicist,Senior,New York,577000.0
+2025-11-19,Deep Learning Engineer,Senior,New York,479000.0
+2025-07-02,Deep Learning Engineer,Executive,Austin,523000.0
+2022-08-19,Data Scientist,Mid,New York,299000.0
+2022-10-23,Machine Learning Engineer,Senior,Emerging Hub,202000.0
+2025-11-02,Machine Learning Engineer,Senior,London,497000.0
+2024-01-13,Data Scientist,Executive,Remote,515000.0
+2025-05-01,Machine Learning Engineer,Entry,San Francisco Bay Area,251000.0
+2023-03-23,Deep Learning Engineer,Senior,New York,402000.0
+2021-10-26,AI Product Manager,Mid,Seattle,254000.0
+2020-01-12,AI Product Manager,Mid,London,203000.0
+2023-03-02,Deep Learning Engineer,Mid,Remote,163000.0
+2020-10-30,Machine Learning Engineer,Mid,San Francisco Bay Area,263000.0
+2024-10-29,AI Product Manager,Mid,San Francisco Bay Area,357000.0
+2020-02-12,AI Product Manager,Senior,Remote,229000.0
+2022-08-01,Machine Learning Engineer,Mid,Seattle,244000.0
+2023-09-11,Computer Vision Engineer,Senior,Austin,387000.0
+2022-06-09,Data Scientist,Mid,London,232000.0
+2022-10-01,NLP Engineer,Entry,Remote,112000.0
+2020-01-21,Agentic AI Architect,Mid,San Francisco Bay Area,283000.0
+2021-02-10,Machine Learning Engineer,Mid,San Francisco Bay Area,266000.0
+2022-10-11,AI Product Manager,Mid,London,229000.0
+2020-12-01,Deep Learning Engineer,Entry,Remote,120000.0
+2025-01-12,Agentic AI Architect,Mid,New York,390000.0
+2023-02-21,AI Research Scientist,Mid,Seattle,315000.0
+2025-01-01,AI Product Manager,Mid,Austin,309000.0
+2021-12-15,Machine Learning Engineer,Mid,Remote,138000.0
+2020-02-20,Data Scientist,Entry,Remote,96000.0
+2020-11-19,Machine Learning Engineer,Executive,Emerging Hub,348000.0
+2022-02-27,Agentic AI Architect,Senior,San Francisco Bay Area,597000.0
+2020-05-20,NLP Engineer,Senior,San Francisco Bay Area,388000.0
+2021-04-14,AI Product Manager,Entry,Austin,168000.0
+2022-02-25,Generative AI Developer,Senior,Remote,334000.0
+2024-12-30,Machine Learning Engineer,Senior,Seattle,444000.0
+2023-09-19,Data Scientist,Senior,Seattle,431000.0
+2025-03-31,Machine Learning Engineer,Entry,Remote,145000.0
+2022-08-21,Machine Learning Engineer,Senior,San Francisco Bay Area,429000.0
+2021-01-07,Machine Learning Engineer,Senior,New York,325000.0
+2024-08-19,AI Research Scientist,Mid,London,366000.0
+2023-03-25,Data Scientist,Senior,London,381000.0
+2024-07-29,Machine Learning Engineer,Mid,Toronto,193000.0
+2020-04-15,Machine Learning Engineer,Mid,New York,237000.0
+2023-12-14,Machine Learning Engineer,Entry,Austin,151000.0
+2024-08-08,Agentic AI Architect,Senior,London,473000.0
+2020-01-02,NLP Engineer,Entry,London,132000.0
+2025-11-07,Generative AI Developer,Mid,Austin,289000.0
+2020-12-15,Data Scientist,Mid,Seattle,241000.0
+2023-07-10,Data Scientist,Mid,San Francisco Bay Area,222000.0
+2022-11-28,NLP Engineer,Entry,San Francisco Bay Area,181000.0
+2021-03-20,Data Scientist,Senior,Seattle,425000.0
+2022-08-09,Data Scientist,Senior,London,328000.0
+2020-02-05,Machine Learning Engineer,Entry,Remote,96000.0
+2023-01-12,Machine Learning Engineer,Entry,Toronto,158000.0
+2024-01-15,Data Scientist,Entry,Remote,126000.0
+2024-12-03,Data Scientist,Senior,New York,523000.0
+2025-01-19,Computer Vision Engineer,Mid,New York,349000.0
+2023-11-09,Machine Learning Engineer,Mid,New York,298000.0
+2023-04-10,Machine Learning Engineer,Entry,San Francisco Bay Area,179000.0
+2023-10-31,NLP Engineer,Senior,San Francisco Bay Area,445000.0
+2024-09-04,Machine Learning Engineer,Senior,London,541000.0
+2023-10-17,Data Scientist,Senior,Emerging Hub,253000.0
+2025-12-28,AI Product Manager,Senior,San Francisco Bay Area,753000.0
+2023-07-24,Machine Learning Engineer,Entry,San Francisco Bay Area,250000.0
+2023-05-28,Machine Learning Engineer,Entry,Remote,137000.0
+2021-06-04,AI Research Scientist,Entry,Seattle,225000.0
+2024-12-11,Data Scientist,Mid,Remote,196000.0
+2020-01-10,Deep Learning Engineer,Entry,Toronto,110000.0
+2022-09-10,NLP Engineer,Mid,Remote,161000.0
+2024-07-14,Machine Learning Engineer,Mid,New York,297000.0
+2024-07-18,Deep Learning Engineer,Executive,Austin,522000.0
+2021-12-20,AI Research Scientist,Senior,New York,434000.0
+2022-12-08,Machine Learning Engineer,Senior,Austin,379000.0
+2022-05-08,Deep Learning Engineer,Senior,New York,338000.0
+2023-08-09,Data Scientist,Entry,San Francisco Bay Area,232000.0
+2024-05-22,AI Research Scientist,Senior,London,432000.0
+2020-02-19,Machine Learning Engineer,Mid,London,196000.0
+2020-05-25,AI Research Scientist,Senior,Remote,289000.0
+2022-07-03,Data Scientist,Mid,Toronto,214000.0
+2024-01-02,NLP Engineer,Executive,Austin,556000.0
+2021-08-03,Machine Learning Engineer,Mid,San Francisco Bay Area,208000.0
+2024-05-03,Data Scientist,Mid,Toronto,212000.0
+2021-04-27,AI Research Scientist,Executive,London,666000.0
+2023-06-03,Computer Vision Engineer,Entry,Remote,129000.0
+2021-11-03,Deep Learning Engineer,Senior,Remote,270000.0
+2021-09-22,Deep Learning Engineer,Senior,San Francisco Bay Area,381000.0
+2021-10-23,NLP Engineer,Senior,Remote,223000.0
+2022-09-14,AI Product Manager,Executive,San Francisco Bay Area,626000.0
+2024-03-26,Data Scientist,Executive,New York,692000.0
+2021-10-11,AI Research Scientist,Entry,London,185000.0
+2022-08-26,AI Product Manager,Senior,San Francisco Bay Area,550000.0
+2023-01-05,Agentic AI Architect,Senior,Toronto,452000.0
+2021-03-16,AI Product Manager,Senior,San Francisco Bay Area,415000.0
+2022-07-09,Data Scientist,Entry,San Francisco Bay Area,204000.0
+2022-02-08,Machine Learning Engineer,Senior,London,348000.0
+2023-09-05,AI Research Scientist,Executive,Toronto,689000.0
+2024-12-31,Computer Vision Engineer,Executive,Remote,523000.0
+2020-09-19,AI Research Scientist,Mid,Toronto,213000.0
+2024-04-26,AI Research Scientist,Entry,Austin,177000.0
+2022-09-25,AI Product Manager,Mid,New York,250000.0
+2021-11-30,Data Scientist,Senior,San Francisco Bay Area,398000.0
+2024-05-22,AI Product Manager,Senior,San Francisco Bay Area,459000.0
+2023-05-26,Data Scientist,Mid,London,224000.0
+2023-01-30,Data Scientist,Entry,Austin,157000.0
+2023-04-05,AI Research Scientist,Mid,New York,381000.0
+2022-10-02,NLP Engineer,Mid,Toronto,197000.0
+2020-02-05,Machine Learning Engineer,Executive,London,496000.0
+2022-01-13,Machine Learning Engineer,Senior,San Francisco Bay Area,446000.0
+2024-10-30,Generative AI Developer,Mid,San Francisco Bay Area,410000.0
+2020-12-18,Machine Learning Engineer,Mid,Remote,159000.0
+2025-04-06,Deep Learning Engineer,Entry,Toronto,139000.0
+2020-03-13,Deep Learning Engineer,Executive,Remote,343000.0
+2023-10-08,AI Research Scientist,Mid,San Francisco Bay Area,372000.0
+2025-03-29,Deep Learning Engineer,Mid,Emerging Hub,220000.0
+2022-12-29,Machine Learning Engineer,Mid,Seattle,274000.0
+2021-12-08,Deep Learning Engineer,Senior,San Francisco Bay Area,359000.0
+2024-12-09,Data Scientist,Senior,Emerging Hub,309000.0
+2022-08-13,Deep Learning Engineer,Senior,Seattle,444000.0
+2020-06-08,Machine Learning Engineer,Mid,Austin,173000.0
+2024-10-01,Deep Learning Engineer,Mid,San Francisco Bay Area,348000.0
+2024-05-04,Machine Learning Engineer,Entry,London,142000.0
+2020-03-07,Data Scientist,Senior,Remote,171000.0
+2020-02-27,Machine Learning Engineer,Entry,Seattle,135000.0
+2020-12-07,Machine Learning Engineer,Mid,Austin,184000.0
+2023-02-27,NLP Engineer,Senior,San Francisco Bay Area,524000.0
+2023-04-10,Data Scientist,Senior,Austin,305000.0
+2023-05-17,AI Ethicist,Mid,Seattle,251000.0
+2024-02-03,Generative AI Developer,Mid,Seattle,380000.0
+2024-12-26,Deep Learning Engineer,Entry,Seattle,210000.0
+2020-04-25,Machine Learning Engineer,Senior,San Francisco Bay Area,342000.0
+2021-10-23,Data Scientist,Senior,Remote,243000.0
+2024-01-05,NLP Engineer,Mid,New York,328000.0
+2025-02-11,Data Scientist,Mid,Seattle,349000.0
+2022-10-13,Machine Learning Engineer,Senior,New York,411000.0
+2020-11-06,Deep Learning Engineer,Senior,Seattle,418000.0
+2020-07-26,AI Product Manager,Mid,Toronto,169000.0
+2021-09-24,NLP Engineer,Mid,Emerging Hub,162000.0
+2025-10-03,Machine Learning Engineer,Entry,New York,216000.0
+2021-10-18,Computer Vision Engineer,Entry,Remote,108000.0
+2023-11-24,Machine Learning Engineer,Executive,London,576000.0
+2025-04-15,Machine Learning Engineer,Senior,San Francisco Bay Area,526000.0
+2024-08-06,AI Product Manager,Senior,Austin,380000.0
+2020-08-24,Machine Learning Engineer,Entry,London,141000.0
+2020-12-13,Data Scientist,Senior,Austin,347000.0
+2021-09-21,Machine Learning Engineer,Mid,Remote,172000.0
+2024-03-20,AI Product Manager,Mid,New York,277000.0
+2025-06-26,NLP Engineer,Mid,Remote,214000.0
+2023-06-25,Deep Learning Engineer,Entry,Remote,152000.0
+2020-12-29,NLP Engineer,Senior,New York,385000.0
+2020-10-12,Machine Learning Engineer,Mid,Austin,208000.0
+2020-05-28,AI Research Scientist,Entry,Seattle,192000.0
+2023-01-12,Data Scientist,Entry,Emerging Hub,106000.0
+2021-03-31,Machine Learning Engineer,Entry,Austin,123000.0
+2024-11-01,AI Research Scientist,Entry,San Francisco Bay Area,292000.0
+2022-03-10,AI Ethicist,Mid,Seattle,225000.0
+2023-03-30,Machine Learning Engineer,Senior,Austin,349000.0
+2022-10-09,Data Scientist,Entry,San Francisco Bay Area,205000.0
+2024-03-03,Machine Learning Engineer,Entry,San Francisco Bay Area,254000.0
+2021-04-25,Machine Learning Engineer,Mid,New York,195000.0
+2024-08-13,AI Ethicist,Senior,Seattle,430000.0
+2025-12-01,AI Research Scientist,Mid,New York,470000.0
+2024-05-20,AI Research Scientist,Mid,Seattle,391000.0
+2020-12-06,NLP Engineer,Mid,San Francisco Bay Area,243000.0
+2025-07-03,Machine Learning Engineer,Mid,Austin,293000.0
+2025-02-09,AI Research Scientist,Entry,London,227000.0
+2022-04-14,Data Scientist,Senior,Seattle,367000.0
+2023-04-18,Deep Learning Engineer,Senior,Seattle,392000.0
+2024-09-21,Agentic AI Architect,Mid,London,279000.0
+2024-08-16,NLP Engineer,Senior,San Francisco Bay Area,511000.0
+2020-11-06,Data Scientist,Senior,San Francisco Bay Area,358000.0
+2020-09-18,NLP Engineer,Mid,San Francisco Bay Area,221000.0
+2023-12-13,Machine Learning Engineer,Mid,Remote,174000.0
+2021-02-09,Machine Learning Engineer,Entry,Remote,109000.0
+2025-12-30,Machine Learning Engineer,Entry,Remote,147000.0
+2020-12-07,Data Scientist,Senior,Toronto,267000.0
+2023-09-01,AI Research Scientist,Senior,Austin,480000.0
+2020-08-31,Deep Learning Engineer,Executive,New York,537000.0
+2021-05-04,AI Ethicist,Senior,Austin,284000.0
+2020-01-12,AI Research Scientist,Entry,San Francisco Bay Area,213000.0
+2021-07-14,AI Research Scientist,Entry,Austin,176000.0
+2020-02-11,Machine Learning Engineer,Senior,Remote,255000.0
+2021-08-16,Machine Learning Engineer,Mid,London,214000.0
+2023-12-23,Deep Learning Engineer,Senior,New York,501000.0
+2024-12-31,Data Scientist,Senior,Seattle,515000.0
+2024-08-20,AI Product Manager,Senior,Austin,331000.0
+2020-05-13,Machine Learning Engineer,Senior,Austin,258000.0
+2022-08-05,Machine Learning Engineer,Entry,Remote,122000.0
+2020-03-13,Data Scientist,Senior,Seattle,367000.0
+2021-02-02,Machine Learning Engineer,Senior,Remote,292000.0
+2023-11-29,Machine Learning Engineer,Mid,London,234000.0
+2020-05-09,Computer Vision Engineer,Senior,Remote,228000.0
+2024-12-16,Machine Learning Engineer,Mid,London,290000.0
+2025-06-24,Deep Learning Engineer,Executive,London,691000.0
+2020-09-22,Data Scientist,Entry,London,162000.0
+2024-04-09,Machine Learning Engineer,Mid,Toronto,188000.0
+2025-06-08,Data Scientist,Entry,Emerging Hub,147000.0
+2022-03-03,NLP Engineer,Senior,San Francisco Bay Area,447000.0
+2023-08-05,Data Scientist,Entry,San Francisco Bay Area,238000.0
+2020-06-12,NLP Engineer,Mid,Remote,146000.0
+2020-04-04,Machine Learning Engineer,Mid,London,204000.0
+2024-12-10,NLP Engineer,Executive,Austin,602000.0
+2023-02-07,Machine Learning Engineer,Mid,New York,247000.0
+2022-04-01,Computer Vision Engineer,Entry,San Francisco Bay Area,174000.0
+2020-08-25,Deep Learning Engineer,Senior,Remote,200000.0
+2025-05-14,AI Ethicist,Mid,Toronto,224000.0
+2022-11-14,Data Scientist,Executive,Seattle,678000.0
+2024-08-03,Machine Learning Engineer,Entry,Seattle,210000.0
+2022-08-21,Machine Learning Engineer,Senior,Remote,276000.0
+2021-06-20,NLP Engineer,Mid,San Francisco Bay Area,284000.0
+2024-05-22,AI Research Scientist,Entry,Remote,173000.0
+2025-06-02,NLP Engineer,Senior,Seattle,637000.0
+2020-05-07,Machine Learning Engineer,Mid,London,203000.0
+2020-04-01,Data Scientist,Senior,Remote,221000.0
+2021-06-26,Machine Learning Engineer,Mid,Austin,184000.0
+2022-04-25,Generative AI Developer,Mid,New York,295000.0
+2024-08-08,Deep Learning Engineer,Mid,Austin,240000.0
+2025-01-25,Generative AI Developer,Executive,Seattle,813000.0
+2021-01-24,Data Scientist,Mid,Seattle,259000.0
+2025-02-27,Deep Learning Engineer,Mid,Emerging Hub,141000.0
+2020-02-12,Computer Vision Engineer,Mid,Remote,142000.0
+2020-09-10,Data Scientist,Mid,Austin,159000.0
+2022-12-19,AI Product Manager,Mid,New York,247000.0
+2024-03-20,Generative AI Developer,Executive,San Francisco Bay Area,954000.0
+2025-05-07,AI Product Manager,Mid,San Francisco Bay Area,412000.0
+2021-10-03,Computer Vision Engineer,Senior,London,295000.0
+2021-11-20,Data Scientist,Entry,Remote,127000.0
+2023-06-30,Data Scientist,Senior,London,420000.0
+2025-05-04,Generative AI Developer,Executive,Remote,546000.0
+2022-12-15,Machine Learning Engineer,Entry,San Francisco Bay Area,190000.0
+2024-01-26,Computer Vision Engineer,Executive,New York,834000.0
+2021-04-01,Computer Vision Engineer,Mid,Seattle,204000.0
+2022-09-09,Deep Learning Engineer,Executive,New York,731000.0
+2025-10-31,Agentic AI Architect,Senior,San Francisco Bay Area,716000.0
+2023-01-27,Data Scientist,Mid,Emerging Hub,159000.0
+2020-05-28,Data Scientist,Entry,Seattle,156000.0
+2023-09-14,Machine Learning Engineer,Mid,Remote,193000.0
+2023-03-25,Data Scientist,Entry,New York,175000.0
+2020-07-08,Data Scientist,Entry,Emerging Hub,92000.0
+2022-06-01,Data Scientist,Entry,London,164000.0
+2021-02-03,AI Product Manager,Mid,Remote,156000.0
+2021-08-31,Generative AI Developer,Senior,San Francisco Bay Area,539000.0
+2024-11-30,Machine Learning Engineer,Entry,Toronto,149000.0
+2024-06-26,Data Scientist,Entry,Remote,151000.0
+2024-04-24,AI Ethicist,Senior,San Francisco Bay Area,498000.0
+2025-11-18,Machine Learning Engineer,Entry,San Francisco Bay Area,215000.0
+2023-10-14,Machine Learning Engineer,Entry,New York,191000.0
+2023-11-04,Machine Learning Engineer,Entry,Remote,124000.0
+2022-03-30,Deep Learning Engineer,Executive,London,494000.0
+2022-03-30,Machine Learning Engineer,Senior,London,324000.0
+2021-02-23,Generative AI Developer,Mid,San Francisco Bay Area,339000.0
+2020-05-03,Data Scientist,Senior,San Francisco Bay Area,341000.0
+2021-02-25,AI Research Scientist,Mid,Remote,204000.0
+2024-02-17,Machine Learning Engineer,Senior,San Francisco Bay Area,488000.0
+2024-05-16,AI Research Scientist,Senior,Austin,446000.0
+2022-02-06,Deep Learning Engineer,Senior,Remote,251000.0
+2025-08-06,NLP Engineer,Mid,Seattle,354000.0
+2025-11-09,NLP Engineer,Entry,Austin,192000.0
+2024-03-29,Deep Learning Engineer,Mid,San Francisco Bay Area,328000.0
+2024-10-30,AI Ethicist,Senior,Austin,435000.0
+2025-08-06,NLP Engineer,Mid,San Francisco Bay Area,362000.0
+2021-05-24,NLP Engineer,Senior,Toronto,223000.0
+2023-04-21,Machine Learning Engineer,Executive,Seattle,697000.0
+2021-01-20,Machine Learning Engineer,Entry,New York,153000.0
+2024-05-16,Machine Learning Engineer,Senior,London,482000.0
+2022-01-11,Deep Learning Engineer,Senior,San Francisco Bay Area,430000.0
+2025-03-26,Data Scientist,Executive,Toronto,543000.0
+2023-12-17,Data Scientist,Executive,Seattle,756000.0
+2022-06-19,AI Product Manager,Senior,Austin,323000.0
+2025-10-13,AI Product Manager,Mid,San Francisco Bay Area,296000.0
+2025-07-02,AI Ethicist,Senior,Austin,442000.0
+2020-08-29,Data Scientist,Entry,San Francisco Bay Area,162000.0
+2025-07-13,Computer Vision Engineer,Senior,New York,585000.0
+2020-06-21,Data Scientist,Executive,Seattle,539000.0
+2021-11-02,Machine Learning Engineer,Mid,Toronto,206000.0
+2020-06-12,Machine Learning Engineer,Senior,Seattle,358000.0
+2021-04-09,Data Scientist,Mid,Remote,171000.0
+2021-05-11,Data Scientist,Mid,Remote,149000.0
+2021-11-30,AI Product Manager,Mid,San Francisco Bay Area,269000.0
+2021-12-03,Machine Learning Engineer,Senior,Austin,259000.0
+2025-04-24,Computer Vision Engineer,Executive,San Francisco Bay Area,834000.0
+2024-11-26,AI Research Scientist,Executive,New York,859000.0
+2020-07-01,Data Scientist,Entry,Toronto,103000.0
+2021-09-20,AI Research Scientist,Senior,Austin,359000.0
+2024-09-27,Data Scientist,Senior,Austin,406000.0
+2021-06-29,Deep Learning Engineer,Mid,Seattle,232000.0
+2024-05-06,Data Scientist,Entry,New York,211000.0
+2021-09-15,Machine Learning Engineer,Mid,San Francisco Bay Area,252000.0
+2021-08-16,Machine Learning Engineer,Executive,Toronto,488000.0
+2022-01-13,AI Research Scientist,Senior,London,437000.0
+2024-11-03,AI Ethicist,Senior,Toronto,362000.0
+2023-12-30,Data Scientist,Mid,Seattle,270000.0
+2025-05-02,Computer Vision Engineer,Senior,Seattle,562000.0
+2025-08-30,Deep Learning Engineer,Entry,Seattle,262000.0
+2020-04-14,Generative AI Developer,Mid,San Francisco Bay Area,298000.0
+2020-01-17,NLP Engineer,Senior,Seattle,313000.0
+2021-01-27,Deep Learning Engineer,Entry,Remote,92000.0
+2021-02-28,Deep Learning Engineer,Senior,Remote,221000.0
+2025-12-16,AI Product Manager,Mid,London,233000.0
+2021-07-25,Data Scientist,Senior,New York,340000.0
+2025-09-07,Data Scientist,Mid,San Francisco Bay Area,361000.0
+2023-01-25,Machine Learning Engineer,Mid,Remote,177000.0
+2020-08-29,NLP Engineer,Entry,San Francisco Bay Area,212000.0
+2022-02-27,NLP Engineer,Entry,Remote,114000.0
+2021-12-15,Machine Learning Engineer,Executive,New York,585000.0
+2022-01-28,Deep Learning Engineer,Mid,Seattle,274000.0
+2022-02-14,AI Research Scientist,Senior,Remote,279000.0
+2020-03-19,Machine Learning Engineer,Executive,San Francisco Bay Area,492000.0
+2022-05-05,Agentic AI Architect,Mid,London,305000.0
+2023-12-10,Machine Learning Engineer,Mid,London,243000.0
+2025-11-04,Machine Learning Engineer,Senior,Seattle,511000.0
+2025-11-18,Deep Learning Engineer,Executive,New York,754000.0
+2022-10-28,Computer Vision Engineer,Executive,Austin,535000.0
+2022-04-24,Machine Learning Engineer,Mid,Toronto,170000.0
+2020-03-27,Deep Learning Engineer,Senior,San Francisco Bay Area,361000.0
+2025-09-21,AI Research Scientist,Entry,Remote,180000.0
+2021-02-11,Machine Learning Engineer,Executive,San Francisco Bay Area,602000.0
+2024-07-26,Machine Learning Engineer,Executive,Seattle,915000.0
+2020-05-27,Deep Learning Engineer,Entry,Seattle,148000.0
+2020-08-19,Data Scientist,Mid,San Francisco Bay Area,233000.0
+2025-05-04,Generative AI Developer,Entry,San Francisco Bay Area,309000.0
+2020-12-31,NLP Engineer,Mid,Emerging Hub,138000.0
+2024-08-01,Agentic AI Architect,Senior,Seattle,644000.0
+2021-03-11,Data Scientist,Mid,San Francisco Bay Area,253000.0
+2021-02-02,Generative AI Developer,Entry,San Francisco Bay Area,234000.0
+2023-05-19,Data Scientist,Mid,Toronto,197000.0
+2023-11-15,Data Scientist,Executive,Remote,478000.0
+2021-07-16,Machine Learning Engineer,Senior,Seattle,365000.0
+2023-07-08,Machine Learning Engineer,Mid,San Francisco Bay Area,246000.0
+2022-02-11,Computer Vision Engineer,Entry,Seattle,231000.0
+2025-07-30,AI Research Scientist,Executive,San Francisco Bay Area,1203000.0
+2023-09-05,Machine Learning Engineer,Senior,San Francisco Bay Area,426000.0
+2025-12-25,Deep Learning Engineer,Mid,New York,341000.0
+2024-04-22,Data Scientist,Entry,Seattle,183000.0
+2022-09-18,Deep Learning Engineer,Entry,London,153000.0
+2023-05-31,Data Scientist,Entry,Seattle,168000.0
+2020-12-25,NLP Engineer,Mid,Remote,150000.0
+2022-07-09,NLP Engineer,Executive,Remote,365000.0
+2022-08-20,AI Research Scientist,Mid,London,302000.0
+2025-01-01,Data Scientist,Senior,New York,522000.0
+2024-06-01,Data Scientist,Mid,New York,273000.0
+2024-06-28,NLP Engineer,Senior,New York,474000.0
+2020-08-04,Data Scientist,Senior,Toronto,233000.0
+2021-01-12,Machine Learning Engineer,Entry,New York,172000.0
+2020-04-28,Machine Learning Engineer,Mid,Remote,134000.0
+2020-07-08,AI Research Scientist,Senior,Remote,324000.0
+2021-01-04,AI Research Scientist,Entry,Seattle,177000.0
+2024-12-06,AI Product Manager,Mid,London,242000.0
+2021-10-13,Machine Learning Engineer,Mid,San Francisco Bay Area,231000.0
+2025-02-25,Data Scientist,Executive,Seattle,797000.0
+2024-02-20,NLP Engineer,Mid,New York,306000.0
+2022-02-08,NLP Engineer,Senior,Seattle,401000.0
+2022-02-19,Data Scientist,Mid,Remote,157000.0
+2024-09-12,AI Research Scientist,Senior,San Francisco Bay Area,499000.0
+2023-08-04,Data Scientist,Mid,New York,280000.0
+2023-06-03,Generative AI Developer,Senior,Austin,486000.0
+2021-06-06,Machine Learning Engineer,Mid,Austin,247000.0
+2021-06-05,Generative AI Developer,Senior,New York,461000.0
+2022-02-21,Computer Vision Engineer,Senior,Remote,243000.0
+2022-07-24,AI Research Scientist,Mid,London,298000.0
+2024-08-15,Machine Learning Engineer,Entry,New York,209000.0
+2021-05-02,AI Research Scientist,Entry,San Francisco Bay Area,264000.0
+2025-01-24,Data Scientist,Entry,New York,205000.0
+2022-04-25,Machine Learning Engineer,Senior,Remote,257000.0
+2025-12-11,Deep Learning Engineer,Mid,Austin,291000.0
+2025-06-26,Agentic AI Architect,Mid,Remote,287000.0
+2024-10-14,Deep Learning Engineer,Senior,New York,538000.0
+2021-11-16,Computer Vision Engineer,Mid,San Francisco Bay Area,249000.0
+2025-11-30,Machine Learning Engineer,Mid,San Francisco Bay Area,401000.0
+2025-12-09,Data Scientist,Entry,Seattle,202000.0
+2024-04-16,Machine Learning Engineer,Executive,Austin,498000.0
+2023-05-30,Deep Learning Engineer,Senior,Remote,325000.0
+2020-02-08,Generative AI Developer,Senior,Seattle,435000.0
+2022-02-18,Deep Learning Engineer,Mid,New York,272000.0
+2023-06-10,Machine Learning Engineer,Senior,New York,436000.0
+2025-04-11,Data Scientist,Entry,New York,226000.0
+2020-10-28,Deep Learning Engineer,Entry,Seattle,140000.0
+2021-10-08,Data Scientist,Entry,San Francisco Bay Area,184000.0
+2021-10-24,AI Product Manager,Mid,San Francisco Bay Area,296000.0
+2024-10-25,NLP Engineer,Mid,San Francisco Bay Area,327000.0
+2020-09-12,Deep Learning Engineer,Mid,San Francisco Bay Area,254000.0
+2021-08-20,Data Scientist,Entry,San Francisco Bay Area,194000.0
+2021-10-23,Data Scientist,Mid,Austin,175000.0
+2020-08-22,Machine Learning Engineer,Senior,Seattle,378000.0
+2023-09-30,Data Scientist,Mid,Emerging Hub,163000.0
+2022-02-08,Data Scientist,Senior,San Francisco Bay Area,405000.0
+2020-07-31,Computer Vision Engineer,Mid,Seattle,271000.0
+2021-04-07,Deep Learning Engineer,Senior,New York,388000.0
+2020-10-09,Machine Learning Engineer,Mid,San Francisco Bay Area,224000.0
+2024-01-26,Data Scientist,Mid,Remote,193000.0
+2023-12-01,Machine Learning Engineer,Mid,San Francisco Bay Area,306000.0
+2020-03-28,Machine Learning Engineer,Senior,Remote,265000.0
+2022-12-03,NLP Engineer,Senior,Remote,278000.0
+2021-04-05,Machine Learning Engineer,Mid,London,251000.0
+2024-09-20,Data Scientist,Mid,London,230000.0
+2023-10-08,Machine Learning Engineer,Senior,Austin,353000.0
