@@ -26,3 +26,34 @@ For data generation and chart reproduction, please see:
 ## Contributing
 
 We encourage open discussion and PRs to expand the intelligence matrix! Please adhere to the structured methodology provided in the synthetic data architecture docs for any additions to the generative parameters.
+
+
+---
+
+## Contributors & Domain Experts
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mlnjsh">
+        <img src="https://github.com/mlnjsh.png" width="80px;" alt="Milan Amrut Joshi"/><br />
+        <sub><b>Milan Amrut Joshi</b></sub>
+      </a><br />
+      <sub>Project Author</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/d3">
+        <img src="https://github.com/d3.png" width="80px;" alt="D3.js"/><br />
+        <sub><b>D3.js</b></sub>
+      </a><br />
+      <sub>Data-Driven Documents visualization</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/observablehq">
+        <img src="https://github.com/observablehq.png" width="80px;" alt="Observable"/><br />
+        <sub><b>Observable</b></sub>
+      </a><br />
+      <sub>Interactive data exploration</sub>
+    </td>
+  </tr>
+</table>
